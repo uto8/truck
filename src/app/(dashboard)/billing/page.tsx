@@ -1,42 +1,23 @@
-import { createClient } from "@/lib/supabase/server";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { InvoiceTable } from "@/components/billing/invoice-table";
 import { CreditCard } from "lucide-react";
+import { mockPayments } from "@/lib/mock-data";
 
-export default async function BillingPage() {
-  const supabase = await createClient();
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
+export default function BillingPage() {
+  const invoices = mockPayments.map((p) => ({
+    id: p.id,
+    jobTitle: p.job_title,
+    driverName: p.driver_name,
+    periodStart: p.period_start,
+    periodEnd: p.period_end,
+    totalDeliveries: p.total_deliveries,
+    subtotal: p.subtotal,
+    platformFee: p.platform_fee,
+    tax: p.tax,
+    total: p.total,
+    status: p.status,
+  }));
 
-  const { data: payments } = await supabase
-    .from("payments")
-    .select(
-      "*, matches!inner(driver_id, job_id, jobs!inner(title, shipper_id), users!inner(name))"
-    )
-    .eq("matches.jobs.shipper_id", user!.id)
-    .order("period_end", { ascending: false });
-
-  const invoices = (payments || []).map((p: Record<string, unknown>) => {
-    const match = p.matches as Record<string, unknown>;
-    const job = match?.jobs as Record<string, unknown>;
-    const driver = match?.users as Record<string, unknown>;
-    return {
-      id: p.id as string,
-      jobTitle: (job?.title as string) || "案件",
-      driverName: (driver?.name as string) || "ドライバー",
-      periodStart: p.period_start as string,
-      periodEnd: p.period_end as string,
-      totalDeliveries: p.total_deliveries as number,
-      subtotal: p.subtotal as number,
-      platformFee: p.platform_fee as number,
-      tax: p.tax as number,
-      total: p.total as number,
-      status: p.status as string,
-    };
-  });
-
-  // サマリー計算
   const totalPending = invoices
     .filter((i) => i.status === "pending")
     .reduce((sum, i) => sum + i.total, 0);

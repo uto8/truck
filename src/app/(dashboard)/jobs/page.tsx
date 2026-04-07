@@ -1,11 +1,10 @@
 import Link from "next/link";
-import { createClient } from "@/lib/supabase/server";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { JobCard } from "@/components/jobs/job-card";
 import { Plus } from "lucide-react";
 import { JOB_STATUS } from "@/lib/constants";
-import type { Job } from "@/lib/types/database.types";
+import { mockJobs, mockMatches } from "@/lib/mock-data";
 
 interface Props {
   searchParams: Promise<{ status?: string }>;
@@ -14,26 +13,15 @@ interface Props {
 export default async function JobsPage({ searchParams }: Props) {
   const params = await searchParams;
   const statusFilter = params.status;
-  const supabase = await createClient();
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
 
-  let query = supabase
-    .from("jobs")
-    .select("*, matches(id)")
-    .eq("shipper_id", user!.id)
-    .order("created_at", { ascending: false });
-
+  let jobs = [...mockJobs];
   if (statusFilter && statusFilter in JOB_STATUS) {
-    query = query.eq("status", statusFilter);
+    jobs = jobs.filter((j) => j.status === statusFilter);
   }
 
-  const { data: jobs } = await query;
-
-  const jobsWithCount = (jobs || []).map((job: Record<string, unknown>) => ({
-    ...(job as unknown as Job),
-    applicant_count: Array.isArray(job.matches) ? job.matches.length : 0,
+  const jobsWithCount = jobs.map((job) => ({
+    ...job,
+    applicant_count: mockMatches.filter((m) => m.job_id === job.id).length,
   }));
 
   const statuses = Object.entries(JOB_STATUS);

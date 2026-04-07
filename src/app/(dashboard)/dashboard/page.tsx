@@ -1,116 +1,79 @@
-import { createClient } from "@/lib/supabase/server";
 import { KpiCard } from "@/components/dashboard/kpi-card";
 import { RecentDeliveries } from "@/components/dashboard/recent-deliveries";
 import { ActionAlerts } from "@/components/dashboard/action-alerts";
 import { Package, Truck, CheckCircle, CreditCard } from "lucide-react";
+import {
+  mockJobs,
+  mockMatches,
+  mockDeliveries,
+  mockPayments,
+} from "@/lib/mock-data";
 
-export default async function DashboardPage() {
-  const supabase = await createClient();
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
+export default function DashboardPage() {
+  const activeJobs = mockJobs.filter(
+    (j) => j.status === "open" || j.status === "matched"
+  ).length;
 
-  // KPIデータ取得
-  const [jobsResult, matchesResult, deliveriesResult, paymentsResult] =
-    await Promise.all([
-      supabase
-        .from("jobs")
-        .select("id", { count: "exact", head: true })
-        .eq("shipper_id", user!.id)
-        .in("status", ["open", "matched"]),
-      supabase
-        .from("matches")
-        .select("id, job_id, jobs!inner(shipper_id)", { count: "exact", head: true })
-        .eq("jobs.shipper_id", user!.id)
-        .in("status", ["approved", "active"]),
-      supabase
-        .from("deliveries")
-        .select("id, matches!inner(job_id, jobs!inner(shipper_id))", {
-          count: "exact",
-          head: true,
-        })
-        .eq("matches.jobs.shipper_id", user!.id)
-        .eq("status", "completed"),
-      supabase
-        .from("payments")
-        .select("id, matches!inner(job_id, jobs!inner(shipper_id))", {
-          count: "exact",
-          head: true,
-        })
-        .eq("matches.jobs.shipper_id", user!.id)
-        .eq("status", "pending"),
-    ]);
+  const activeDrivers = mockMatches.filter(
+    (m) => m.status === "approved" || m.status === "active"
+  ).length;
 
-  // 最近の配送取得
-  const { data: recentDeliveries } = await supabase
-    .from("deliveries")
-    .select(
-      "id, scheduled_date, status, matches!inner(driver_id, job_id, jobs!inner(title, shipper_id), users!inner(name))"
+  const completedDeliveries = mockDeliveries.filter(
+    (d) => d.status === "completed"
+  ).length;
+
+  const pendingPayments = mockPayments.filter(
+    (p) => p.status === "pending"
+  ).length;
+
+  const recentList = mockDeliveries
+    .sort(
+      (a, b) =>
+        new Date(b.scheduled_date).getTime() -
+        new Date(a.scheduled_date).getTime()
     )
-    .eq("matches.jobs.shipper_id", user!.id)
-    .order("scheduled_date", { ascending: false })
-    .limit(5);
+    .slice(0, 5)
+    .map((d) => ({
+      id: d.id,
+      jobTitle: d.job_title,
+      driverName: d.driver_name,
+      scheduledDate: d.scheduled_date,
+      status: d.status,
+    }));
 
-  // 新規応募アラート
-  const { data: newApplicants } = await supabase
-    .from("matches")
-    .select("id, job_id, jobs!inner(title, shipper_id)")
-    .eq("jobs.shipper_id", user!.id)
-    .eq("status", "applied")
-    .limit(5);
-
-  const deliveryList = (recentDeliveries || []).map((d: Record<string, unknown>) => {
-    const match = d.matches as Record<string, unknown> | undefined;
-    const job = match?.jobs as Record<string, unknown> | undefined;
-    const driver = match?.users as Record<string, unknown> | undefined;
-    return {
-      id: d.id as string,
-      jobTitle: (job?.title as string) || "案件",
-      driverName: (driver?.name as string) || "ドライバー",
-      scheduledDate: d.scheduled_date as string,
-      status: d.status as string,
-    };
-  });
-
-  const alerts = (newApplicants || []).map((m: Record<string, unknown>) => {
-    const job = m.jobs as Record<string, unknown> | undefined;
-    return {
-      id: m.id as string,
-      type: "new_applicant" as const,
-      message: `「${(job?.title as string) || "案件"}」に新しい応募があります`,
-      href: `/jobs/${m.job_id}`,
-    };
-  });
+  const newApplicants = mockMatches.filter((m) => m.status === "applied");
+  const alerts = newApplicants.map((m) => ({
+    id: m.id,
+    type: "new_applicant" as const,
+    message: `「${m.job_title}」に${m.driver.name}さんから応募があります`,
+    href: `/jobs/${m.job_id}`,
+  }));
 
   return (
     <div className="space-y-6">
       <h1 className="text-2xl font-bold">ダッシュボード</h1>
 
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        <KpiCard
-          title="稼働中の案件"
-          value={jobsResult.count ?? 0}
-          icon={Package}
-        />
+        <KpiCard title="稼働中の案件" value={activeJobs} icon={Package} />
         <KpiCard
           title="契約中ドライバー"
-          value={matchesResult.count ?? 0}
+          value={activeDrivers}
           icon={Truck}
         />
         <KpiCard
           title="完了配送数"
-          value={deliveriesResult.count ?? 0}
+          value={completedDeliveries}
           icon={CheckCircle}
         />
         <KpiCard
           title="未払い請求"
-          value={paymentsResult.count ?? 0}
+          value={pendingPayments}
           icon={CreditCard}
         />
       </div>
 
       <div className="grid gap-6 lg:grid-cols-2">
-        <RecentDeliveries deliveries={deliveryList} />
+        <RecentDeliveries deliveries={recentList} />
         <ActionAlerts alerts={alerts} />
       </div>
     </div>

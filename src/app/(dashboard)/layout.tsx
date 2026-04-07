@@ -1,30 +1,14 @@
-import { createClient } from "@/lib/supabase/server";
-import { redirect } from "next/navigation";
 import { Sidebar } from "@/components/layout/sidebar";
 import { Header } from "@/components/layout/header";
-import type { User } from "@/lib/types/database.types";
+import { mockCurrentUser } from "@/lib/mock-data";
 
 export default async function DashboardLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
-  const supabase = await createClient();
-  const {
-    data: { user: authUser },
-  } = await supabase.auth.getUser();
-
-  if (!authUser) {
-    redirect("/login");
-  }
-
-  const { data: profile } = await supabase
-    .from("users")
-    .select("*")
-    .eq("id", authUser.id)
-    .single();
-
-  const userName = (profile as User | null)?.name ?? authUser.email ?? "ユーザー";
+  // テストモード: モックデータ使用
+  const userName = mockCurrentUser.name;
 
   return (
     <div className="flex h-screen bg-gray-50">
