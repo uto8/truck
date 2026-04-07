@@ -1,0 +1,79 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - heading "マイページ" [level=1] [ref=e5]
+      - generic [ref=e6]:
+        - generic [ref=e9]:
+          - generic [ref=e11]: 鈴木
+          - generic [ref=e12]:
+            - generic [ref=e13]:
+              - heading "鈴木 一郎" [level=2] [ref=e14]
+              - img [ref=e15]
+            - generic [ref=e18]:
+              - img [ref=e19]
+              - generic [ref=e21]: "4.8"
+              - generic [ref=e22]: (45件)
+            - paragraph [ref=e23]: suzuki@example.com
+        - generic [ref=e24]:
+          - generic [ref=e26]: 車両・免許情報
+          - generic [ref=e27]:
+            - generic [ref=e28]:
+              - generic [ref=e29]:
+                - img [ref=e30]
+                - generic [ref=e35]: 車両
+              - generic [ref=e36]: 4t車 (品川 100 あ 1234)
+            - generic [ref=e37]:
+              - generic [ref=e38]:
+                - img [ref=e39]
+                - generic [ref=e43]: 免許
+              - generic [ref=e44]: 大型免許
+            - generic [ref=e45]:
+              - generic [ref=e46]:
+                - img [ref=e47]
+                - generic [ref=e49]: 免許有効期限
+              - generic [ref=e50]: 2028-05-15
+            - generic [ref=e51]:
+              - generic [ref=e52]:
+                - img [ref=e53]
+                - generic [ref=e66]: 冷蔵冷凍車
+              - generic [ref=e67]: 対応
+            - generic [ref=e68]:
+              - generic [ref=e69]:
+                - img [ref=e70]
+                - generic [ref=e72]: 任意保険
+              - generic [ref=e73]: 確認済み
+        - generic [ref=e74]:
+          - generic [ref=e76]: 活動エリア
+          - generic [ref=e78]:
+            - img [ref=e79]
+            - generic [ref=e82]: 半径50km圏内
+        - generic [ref=e83]:
+          - generic [ref=e85]: アカウント
+          - generic [ref=e86]:
+            - generic [ref=e87]:
+              - generic [ref=e88]: 電話番号
+              - generic [ref=e89]: "09011112222"
+            - generic [ref=e90]:
+              - generic [ref=e91]: 登録日
+              - generic [ref=e92]: 2025/6/1
+    - navigation [ref=e93]:
+      - generic [ref=e94]:
+        - link "探す" [ref=e95] [cursor=pointer]:
+          - /url: /driver
+          - img [ref=e96]
+          - generic [ref=e99]: 探す
+        - link "マイ案件" [ref=e100] [cursor=pointer]:
+          - /url: /driver/my-jobs
+          - img [ref=e101]
+          - generic [ref=e104]: マイ案件
+        - link "メッセージ" [ref=e105] [cursor=pointer]:
+          - /url: /driver/messages
+          - img [ref=e106]
+          - generic [ref=e108]: メッセージ
+        - link "マイページ" [ref=e109] [cursor=pointer]:
+          - /url: /driver/profile
+          - img [ref=e110]
+          - generic [ref=e113]: マイページ
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e119] [cursor=pointer]:
+    - img [ref=e120]

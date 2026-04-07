@@ -1,0 +1,46 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - img [ref=e7]
+        - generic [ref=e10]: 配送マッチング
+      - heading "荷主とドライバーを つなぐプラットフォーム" [level=1] [ref=e11]:
+        - text: 荷主とドライバーを
+        - text: つなぐプラットフォーム
+      - paragraph [ref=e12]: 定期配送案件の登録からドライバーの選定、 スケジュール管理、決済までをワンストップで実現します。
+      - generic [ref=e13]:
+        - generic [ref=e14]:
+          - paragraph [ref=e15]: 500+
+          - paragraph [ref=e16]: 登録ドライバー
+        - generic [ref=e17]:
+          - paragraph [ref=e18]: 98%
+          - paragraph [ref=e19]: マッチング率
+        - generic [ref=e20]:
+          - paragraph [ref=e21]: "4.8"
+          - paragraph [ref=e22]: 平均評価
+    - generic [ref=e24]:
+      - generic [ref=e25]:
+        - generic [ref=e26]:
+          - generic [ref=e27]: ログイン
+          - generic [ref=e28]: 荷主アカウントでログイン
+        - generic [ref=e30]:
+          - generic [ref=e31]:
+            - generic [ref=e32]: メールアドレス
+            - textbox "メールアドレス" [ref=e33]:
+              - /placeholder: mail@example.com
+          - generic [ref=e34]:
+            - generic [ref=e35]: パスワード
+            - textbox "パスワード" [ref=e36]
+          - button "ログイン" [ref=e37]
+          - paragraph [ref=e38]:
+            - text: アカウントをお持ちでない方は
+            - link "新規登録" [ref=e39] [cursor=pointer]:
+              - /url: /register
+      - paragraph [ref=e40]:
+        - text: ドライバーの方は
+        - link "ドライバーアプリ" [ref=e41] [cursor=pointer]:
+          - /url: /driver
+        - text: をご利用ください
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e47] [cursor=pointer]:
+    - img [ref=e48]

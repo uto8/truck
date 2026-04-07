@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { AlertCircle, UserPlus, Clock } from "lucide-react";
+import { AlertCircle, UserPlus, Clock, ChevronRight, Zap } from "lucide-react";
 
 interface Alert {
   id: string;
@@ -14,16 +14,38 @@ interface ActionAlertsProps {
 }
 
 const alertConfig = {
-  new_applicant: { icon: UserPlus, color: "text-blue-600" },
-  upcoming_delivery: { icon: Clock, color: "text-yellow-600" },
-  unpaid_invoice: { icon: AlertCircle, color: "text-red-600" },
+  new_applicant: {
+    icon: UserPlus,
+    bg: "bg-blue-50",
+    iconColor: "text-blue-600",
+  },
+  upcoming_delivery: {
+    icon: Clock,
+    bg: "bg-amber-50",
+    iconColor: "text-amber-600",
+  },
+  unpaid_invoice: {
+    icon: AlertCircle,
+    bg: "bg-red-50",
+    iconColor: "text-red-600",
+  },
 };
 
 export function ActionAlerts({ alerts }: ActionAlertsProps) {
   return (
-    <Card>
-      <CardHeader>
-        <CardTitle className="text-base">アクション</CardTitle>
+    <Card className="border-none shadow-sm">
+      <CardHeader className="pb-3">
+        <div className="flex items-center gap-2">
+          <div className="rounded-lg bg-amber-100 p-1.5">
+            <Zap className="h-4 w-4 text-amber-600" />
+          </div>
+          <CardTitle className="text-base">アクション</CardTitle>
+          {alerts.length > 0 && (
+            <span className="ml-auto flex h-5 w-5 items-center justify-center rounded-full bg-red-500 text-[10px] font-bold text-white">
+              {alerts.length}
+            </span>
+          )}
+        </div>
       </CardHeader>
       <CardContent>
         {alerts.length === 0 ? (
@@ -39,10 +61,15 @@ export function ActionAlerts({ alerts }: ActionAlertsProps) {
                 <Link
                   key={alert.id}
                   href={alert.href}
-                  className="flex items-center gap-3 rounded-lg border p-3 hover:bg-gray-50 transition-colors"
+                  className="flex items-center gap-3 rounded-xl border p-3 hover:bg-gray-50 transition-colors group"
                 >
-                  <Icon className={`h-5 w-5 ${config.color}`} />
-                  <span className="text-sm">{alert.message}</span>
+                  <div
+                    className={`rounded-lg p-2 ${config.bg}`}
+                  >
+                    <Icon className={`h-4 w-4 ${config.iconColor}`} />
+                  </div>
+                  <span className="text-sm flex-1">{alert.message}</span>
+                  <ChevronRight className="h-4 w-4 text-gray-300 group-hover:text-gray-500 transition-colors" />
                 </Link>
               );
             })}

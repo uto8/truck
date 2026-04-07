@@ -42,34 +42,42 @@ export default function DriverHomePage() {
   return (
     <div>
       {/* ヘッダー */}
-      <div className="sticky top-0 z-40 bg-white border-b px-4 pt-4 pb-3">
-        <div className="flex items-center justify-between mb-3">
-          <h1 className="text-xl font-bold">案件を探す</h1>
-          <div className="text-sm text-gray-500">
-            {mockCurrentDriver.name}
+      <div className="sticky top-0 z-40">
+        <div className="bg-gradient-to-r from-blue-600 to-indigo-600 px-4 pt-4 pb-5">
+          <div className="flex items-center justify-between mb-3">
+            <div>
+              <p className="text-blue-100 text-xs">こんにちは、{mockCurrentDriver.name}さん</p>
+              <h1 className="text-xl font-bold text-white">案件を探す</h1>
+            </div>
+            <div className="h-9 w-9 rounded-full bg-white/20 flex items-center justify-center">
+              <span className="text-sm font-bold text-white">
+                {mockCurrentDriver.name.slice(0, 1)}
+              </span>
+            </div>
           </div>
-        </div>
-        <div className="flex gap-2">
-          <div className="relative flex-1">
-            <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-gray-400" />
-            <Input
-              placeholder="エリア・キーワードで検索"
-              value={searchQuery}
-              onChange={(e) => setSearchQuery(e.target.value)}
-              className="pl-9"
-            />
+          <div className="flex gap-2">
+            <div className="relative flex-1">
+              <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-gray-300" />
+              <Input
+                placeholder="エリア・キーワードで検索"
+                value={searchQuery}
+                onChange={(e) => setSearchQuery(e.target.value)}
+                className="pl-9 bg-white/10 border-white/20 text-white placeholder:text-blue-200 focus:bg-white focus:text-gray-900 focus:placeholder:text-gray-400 transition-colors"
+              />
+            </div>
+            <Button
+              variant={showFilters ? "secondary" : "ghost"}
+              size="icon"
+              className={showFilters ? "" : "bg-white/10 border-white/20 text-white hover:bg-white/20"}
+              onClick={() => setShowFilters(!showFilters)}
+            >
+              <SlidersHorizontal className="h-4 w-4" />
+            </Button>
           </div>
-          <Button
-            variant={showFilters ? "default" : "outline"}
-            size="icon"
-            onClick={() => setShowFilters(!showFilters)}
-          >
-            <SlidersHorizontal className="h-4 w-4" />
-          </Button>
         </div>
 
         {showFilters && (
-          <div className="mt-3 space-y-2">
+          <div className="bg-white border-b px-4 py-3 space-y-2">
             <p className="text-xs font-medium text-gray-500">車種で絞り込み</p>
             <div className="flex gap-2 flex-wrap">
               <Badge

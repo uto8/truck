@@ -18,15 +18,18 @@ export function JobCardDriver({ job, shipper }: JobCardDriverProps) {
 
   return (
     <Link href={`/driver/jobs/${job.id}`}>
-      <Card className="hover:shadow-md transition-shadow">
+      <Card className="hover:shadow-md transition-shadow border-none shadow-sm overflow-hidden">
         <CardContent className="p-4">
           <div className="flex items-start justify-between mb-2">
             <h3 className="font-semibold text-base leading-tight">
               {job.title}
             </h3>
-            <span className="shrink-0 ml-2 text-lg font-bold text-blue-600">
-              ¥{job.reward_per_trip.toLocaleString()}
-            </span>
+            <div className="shrink-0 ml-2 text-right">
+              <span className="text-lg font-bold text-blue-600">
+                ¥{job.reward_per_trip.toLocaleString()}
+              </span>
+              <p className="text-[10px] text-gray-400">/ 回</p>
+            </div>
           </div>
 
           {shipper && (

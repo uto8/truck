@@ -44,22 +44,25 @@ export function Header({ userName }: HeaderProps) {
 
       <div className="flex-1" />
 
-      <div className="flex items-center gap-2">
+      <div className="flex items-center gap-3">
         <Button
           variant="ghost"
           size="icon"
-          className="relative"
+          className="relative rounded-full"
           onClick={() => router.push("/dashboard")}
         >
-          <Bell className="h-5 w-5" />
+          <Bell className="h-5 w-5 text-gray-500" />
+          <span className="absolute -top-0.5 -right-0.5 flex h-4 w-4 items-center justify-center rounded-full bg-red-500 text-[10px] font-bold text-white">
+            2
+          </span>
         </Button>
 
         <DropdownMenu>
           <DropdownMenuTrigger
             render={
-              <Button variant="ghost" className="gap-2">
-                <Avatar className="h-8 w-8">
-                  <AvatarFallback className="text-xs">{initials}</AvatarFallback>
+              <Button variant="ghost" className="gap-2 rounded-full px-2">
+                <Avatar className="h-8 w-8 bg-gradient-to-br from-blue-500 to-indigo-600">
+                  <AvatarFallback className="text-xs text-white bg-transparent">{initials}</AvatarFallback>
                 </Avatar>
                 <span className="hidden text-sm font-medium sm:inline-block">
                   {userName}

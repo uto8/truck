@@ -1,0 +1,90 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - img [ref=e5]
+        - generic [ref=e10]: 配送マッチング
+      - navigation [ref=e11]:
+        - link "ダッシュボード" [ref=e12] [cursor=pointer]:
+          - /url: /dashboard
+          - img [ref=e13]
+          - text: ダッシュボード
+        - link "案件管理" [ref=e18] [cursor=pointer]:
+          - /url: /jobs
+          - img [ref=e19]
+          - text: 案件管理
+        - link "ドライバー管理" [ref=e23] [cursor=pointer]:
+          - /url: /drivers
+          - img [ref=e24]
+          - text: ドライバー管理
+        - link "配送トラッキング" [ref=e29] [cursor=pointer]:
+          - /url: /tracking
+          - img [ref=e30]
+          - text: 配送トラッキング
+        - link "請求・支払い" [ref=e33] [cursor=pointer]:
+          - /url: /billing
+          - img [ref=e34]
+          - text: 請求・支払い
+        - link "メッセージ" [ref=e36] [cursor=pointer]:
+          - /url: /messages
+          - img [ref=e37]
+          - text: メッセージ
+        - link "設定" [ref=e39] [cursor=pointer]:
+          - /url: /settings
+          - img [ref=e40]
+          - text: 設定
+    - generic [ref=e43]:
+      - banner [ref=e44]:
+        - generic [ref=e45]:
+          - button [ref=e46]:
+            - img
+          - button "田中 田中 太郎" [ref=e47]:
+            - generic [ref=e49]: 田中
+            - generic [ref=e50]: 田中 太郎
+      - main [ref=e51]:
+        - generic [ref=e52]:
+          - heading "請求・支払い" [level=1] [ref=e53]
+          - generic [ref=e54]:
+            - generic [ref=e55]:
+              - generic [ref=e57]: 未払い合計
+              - paragraph [ref=e59]: ¥79,860
+            - generic [ref=e60]:
+              - generic [ref=e62]: 支払い済み合計
+              - paragraph [ref=e64]: ¥212,960
+          - generic [ref=e65]:
+            - generic [ref=e67]: 請求一覧
+            - table [ref=e70]:
+              - rowgroup [ref=e71]:
+                - row "期間 案件 ドライバー 配送数 小計 手数料 合計 ステータス" [ref=e72]:
+                  - columnheader "期間" [ref=e73]
+                  - columnheader "案件" [ref=e74]
+                  - columnheader "ドライバー" [ref=e75]
+                  - columnheader "配送数" [ref=e76]
+                  - columnheader "小計" [ref=e77]
+                  - columnheader "手数料" [ref=e78]
+                  - columnheader "合計" [ref=e79]
+                  - columnheader "ステータス" [ref=e80]
+              - rowgroup [ref=e81]:
+                - row "2026-03-01 〜 2026-03-31 新宿→さいたま 精密機器配送 山田 花子 8回 ¥176,000 ¥17,600 ¥212,960 支払い済み" [ref=e82]:
+                  - cell "2026-03-01 〜 2026-03-31" [ref=e83]
+                  - cell "新宿→さいたま 精密機器配送" [ref=e84]
+                  - cell "山田 花子" [ref=e85]
+                  - cell "8回" [ref=e86]
+                  - cell "¥176,000" [ref=e87]
+                  - cell "¥17,600" [ref=e88]
+                  - cell "¥212,960" [ref=e89]
+                  - cell "支払い済み" [ref=e90]:
+                    - generic [ref=e91]: 支払い済み
+                - row "2026-04-01 〜 2026-04-30 新宿→さいたま 精密機器配送 山田 花子 3回 ¥66,000 ¥6,600 ¥79,860 未払い" [ref=e92]:
+                  - cell "2026-04-01 〜 2026-04-30" [ref=e93]
+                  - cell "新宿→さいたま 精密機器配送" [ref=e94]
+                  - cell "山田 花子" [ref=e95]
+                  - cell "3回" [ref=e96]
+                  - cell "¥66,000" [ref=e97]
+                  - cell "¥6,600" [ref=e98]
+                  - cell "¥79,860" [ref=e99]
+                  - cell "未払い" [ref=e100]:
+                    - generic [ref=e101]: 未払い
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e107] [cursor=pointer]:
+    - img [ref=e108]

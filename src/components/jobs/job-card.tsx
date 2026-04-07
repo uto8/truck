@@ -17,7 +17,7 @@ export function JobCard({ job }: JobCardProps) {
 
   return (
     <Link href={`/jobs/${job.id}`}>
-      <Card className="hover:shadow-md transition-shadow cursor-pointer">
+      <Card className="hover:shadow-md transition-shadow cursor-pointer border-none shadow-sm">
         <CardContent className="p-4">
           <div className="flex items-start justify-between">
             <div className="flex-1">

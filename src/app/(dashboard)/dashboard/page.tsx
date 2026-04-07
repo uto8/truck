@@ -2,6 +2,7 @@ import { KpiCard } from "@/components/dashboard/kpi-card";
 import { RecentDeliveries } from "@/components/dashboard/recent-deliveries";
 import { ActionAlerts } from "@/components/dashboard/action-alerts";
 import { Package, Truck, CheckCircle, CreditCard } from "lucide-react";
+import { mockCurrentUser } from "@/lib/mock-data";
 import {
   mockJobs,
   mockMatches,
@@ -49,26 +50,47 @@ export default function DashboardPage() {
     href: `/jobs/${m.job_id}`,
   }));
 
+  const hour = new Date().getHours();
+  const greeting =
+    hour < 12 ? "おはようございます" : hour < 18 ? "こんにちは" : "お疲れさまです";
+
   return (
     <div className="space-y-6">
-      <h1 className="text-2xl font-bold">ダッシュボード</h1>
+      {/* ウェルカムバナー */}
+      <div className="rounded-2xl bg-gradient-to-r from-blue-600 to-indigo-600 p-6 text-white">
+        <p className="text-sm opacity-80">{greeting}</p>
+        <h1 className="text-2xl font-bold mt-0.5">
+          {mockCurrentUser.company_name || mockCurrentUser.name}
+        </h1>
+        <p className="text-sm mt-2 opacity-80">
+          本日の配送予定やアクションを確認しましょう
+        </p>
+      </div>
 
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        <KpiCard title="稼働中の案件" value={activeJobs} icon={Package} />
+        <KpiCard
+          title="稼働中の案件"
+          value={activeJobs}
+          icon={Package}
+          color="blue"
+        />
         <KpiCard
           title="契約中ドライバー"
           value={activeDrivers}
           icon={Truck}
+          color="green"
         />
         <KpiCard
           title="完了配送数"
           value={completedDeliveries}
           icon={CheckCircle}
+          color="purple"
         />
         <KpiCard
           title="未払い請求"
           value={pendingPayments}
           icon={CreditCard}
+          color="orange"
         />
       </div>
 

@@ -1,0 +1,137 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - img [ref=e5]
+        - generic [ref=e10]: 配送マッチング
+      - navigation [ref=e11]:
+        - link "ダッシュボード" [ref=e12] [cursor=pointer]:
+          - /url: /dashboard
+          - img [ref=e13]
+          - text: ダッシュボード
+        - link "案件管理" [ref=e18] [cursor=pointer]:
+          - /url: /jobs
+          - img [ref=e19]
+          - text: 案件管理
+        - link "ドライバー管理" [ref=e23] [cursor=pointer]:
+          - /url: /drivers
+          - img [ref=e24]
+          - text: ドライバー管理
+        - link "配送トラッキング" [ref=e29] [cursor=pointer]:
+          - /url: /tracking
+          - img [ref=e30]
+          - text: 配送トラッキング
+        - link "請求・支払い" [ref=e33] [cursor=pointer]:
+          - /url: /billing
+          - img [ref=e34]
+          - text: 請求・支払い
+        - link "メッセージ" [ref=e36] [cursor=pointer]:
+          - /url: /messages
+          - img [ref=e37]
+          - text: メッセージ
+        - link "設定" [ref=e39] [cursor=pointer]:
+          - /url: /settings
+          - img [ref=e40]
+          - text: 設定
+    - generic [ref=e43]:
+      - banner [ref=e44]:
+        - generic [ref=e45]:
+          - button [ref=e46]:
+            - img
+          - button "田中 田中 太郎" [ref=e47]:
+            - generic [ref=e49]: 田中
+            - generic [ref=e50]: 田中 太郎
+      - main [ref=e51]:
+        - generic [ref=e52]:
+          - generic [ref=e53]:
+            - generic [ref=e54]:
+              - generic [ref=e55]:
+                - heading "東京→横浜 冷蔵食品定期配送" [level=1] [ref=e56]
+                - generic [ref=e57]: 募集中
+              - paragraph [ref=e58]: "作成日: 2026/3/28"
+            - button "終了する" [ref=e60]:
+              - img
+              - text: 終了する
+          - paragraph [ref=e61]: スーパー向け冷蔵食品の定期配送です。毎週月・水・金の朝便。品質管理のため冷蔵車必須。
+          - generic [ref=e62]:
+            - generic [ref=e64]: 案件詳細
+            - generic [ref=e65]:
+              - generic [ref=e66]:
+                - generic [ref=e67]:
+                  - img [ref=e68]
+                  - generic [ref=e71]:
+                    - paragraph [ref=e72]: 集荷先
+                    - paragraph [ref=e73]: 東京都中央区築地5-2-1
+                - generic [ref=e74]:
+                  - img [ref=e75]
+                  - generic [ref=e78]:
+                    - paragraph [ref=e79]: 配送先
+                    - paragraph [ref=e80]: 神奈川県横浜市中区港町1-1
+              - separator [ref=e81]
+              - generic [ref=e82]:
+                - generic [ref=e83]:
+                  - img [ref=e84]
+                  - generic [ref=e89]:
+                    - paragraph [ref=e90]: 車種・荷物
+                    - paragraph [ref=e91]: 4t車 / 冷蔵
+                - generic [ref=e92]:
+                  - img [ref=e93]
+                  - generic [ref=e95]:
+                    - paragraph [ref=e96]: スケジュール
+                    - paragraph [ref=e97]: 毎週 月・水・金
+                    - paragraph [ref=e98]: 06:00〜09:00
+              - separator [ref=e99]
+              - generic [ref=e100]:
+                - generic [ref=e101]:
+                  - img [ref=e102]
+                  - generic [ref=e105]:
+                    - paragraph [ref=e106]: 報酬
+                    - paragraph [ref=e107]: ¥18,000 / 回
+                - generic [ref=e108]:
+                  - paragraph [ref=e109]: 契約期間
+                  - paragraph [ref=e110]: 6ヶ月
+          - generic [ref=e111]:
+            - generic [ref=e113]: 応募者 (2件)
+            - generic [ref=e115]:
+              - generic [ref=e116]:
+                - generic [ref=e118]: 鈴木
+                - generic [ref=e119]:
+                  - generic [ref=e120]:
+                    - paragraph [ref=e121]: 鈴木 一郎
+                    - generic [ref=e122]: 応募中
+                    - img [ref=e123]
+                  - generic [ref=e125]:
+                    - generic [ref=e126]:
+                      - img [ref=e127]
+                      - text: 4.8 (45件)
+                    - generic [ref=e129]:
+                      - img [ref=e130]
+                      - text: 4t車
+                    - generic [ref=e135]: 大型免許
+                    - generic [ref=e136]: 冷蔵冷凍対応
+                  - paragraph [ref=e137]: 2026/4/2 に応募
+                - generic [ref=e138]:
+                  - button "却下" [ref=e139]
+                  - button "承認" [ref=e140]
+              - generic [ref=e141]:
+                - generic [ref=e143]: 佐藤
+                - generic [ref=e144]:
+                  - generic [ref=e145]:
+                    - paragraph [ref=e146]: 佐藤 健太
+                    - generic [ref=e147]: 応募中
+                  - generic [ref=e148]:
+                    - generic [ref=e149]:
+                      - img [ref=e150]
+                      - text: 4.2 (8件)
+                    - generic [ref=e152]:
+                      - img [ref=e153]
+                      - text: 軽車
+                    - generic [ref=e158]: 普通免許
+                  - paragraph [ref=e159]: 2026/4/3 に応募
+                - generic [ref=e160]:
+                  - button "却下" [ref=e161]
+                  - button "承認" [ref=e162]
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e168] [cursor=pointer]:
+    - img [ref=e169]
+  - alert [ref=e172]

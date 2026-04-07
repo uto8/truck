@@ -1,0 +1,160 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - heading "案件を探す" [level=1] [ref=e6]
+          - generic [ref=e7]: 鈴木 一郎
+        - generic [ref=e8]:
+          - generic [ref=e9]:
+            - img [ref=e10]
+            - textbox "エリア・キーワードで検索" [ref=e13]
+          - button [ref=e14]:
+            - img
+      - generic [ref=e15]:
+        - paragraph [ref=e16]: 5件の案件が見つかりました
+        - generic [ref=e17]:
+          - generic [ref=e19]: 応募済み
+          - link "東京→横浜 冷蔵食品定期配送 ¥18,000 田中運送株式会社 4.5 東京都中央区築地5-2-1 → 神奈川県横浜市中区港町1-1 毎週月・水・金 06:00〜09:00 4t車 冷蔵 6ヶ月 35.5km" [ref=e20] [cursor=pointer]:
+            - /url: /driver/jobs/job-001
+            - generic [ref=e22]:
+              - generic [ref=e23]:
+                - heading "東京→横浜 冷蔵食品定期配送" [level=3] [ref=e24]
+                - generic [ref=e25]: ¥18,000
+              - generic [ref=e26]:
+                - img [ref=e27]
+                - generic [ref=e31]: 田中運送株式会社
+                - generic [ref=e32]:
+                  - img [ref=e33]
+                  - text: "4.5"
+              - generic [ref=e35]:
+                - generic [ref=e36]:
+                  - img [ref=e37]
+                  - generic [ref=e40]: 東京都中央区築地5-2-1 → 神奈川県横浜市中区港町1-1
+                - generic [ref=e41]:
+                  - img [ref=e42]
+                  - generic [ref=e44]: 毎週月・水・金 06:00〜09:00
+              - generic [ref=e45]:
+                - generic [ref=e46]: 4t車
+                - generic [ref=e47]: 冷蔵
+                - generic [ref=e48]: 6ヶ月
+                - generic [ref=e49]: 35.5km
+        - link "池袋→船橋 家電製品定期配送 ¥25,000 山本ロジスティクス株式会社 4.3 東京都豊島区東池袋1-18-1 → 千葉県船橋市本町1-3-1 毎週火・金 09:00〜15:00 4t車 常温 6ヶ月 32km" [ref=e51] [cursor=pointer]:
+          - /url: /driver/jobs/job-101
+          - generic [ref=e53]:
+            - generic [ref=e54]:
+              - heading "池袋→船橋 家電製品定期配送" [level=3] [ref=e55]
+              - generic [ref=e56]: ¥25,000
+            - generic [ref=e57]:
+              - img [ref=e58]
+              - generic [ref=e62]: 山本ロジスティクス株式会社
+              - generic [ref=e63]:
+                - img [ref=e64]
+                - text: "4.3"
+            - generic [ref=e66]:
+              - generic [ref=e67]:
+                - img [ref=e68]
+                - generic [ref=e71]: 東京都豊島区東池袋1-18-1 → 千葉県船橋市本町1-3-1
+              - generic [ref=e72]:
+                - img [ref=e73]
+                - generic [ref=e75]: 毎週火・金 09:00〜15:00
+            - generic [ref=e76]:
+              - generic [ref=e77]: 4t車
+              - generic [ref=e78]: 常温
+              - generic [ref=e79]: 6ヶ月
+              - generic [ref=e80]: 32km
+        - generic [ref=e81]:
+          - generic [ref=e83]: 応募済み
+          - link "大田区→相模原 精密部品配送 ¥20,000 高橋製作所 4.7 東京都大田区蒲田5-13-14 → 神奈川県相模原市中央区中央2-11-15 毎週月・水・金 07:00〜11:00 2t車 精密 12ヶ月 40.5km" [ref=e84] [cursor=pointer]:
+            - /url: /driver/jobs/job-102
+            - generic [ref=e86]:
+              - generic [ref=e87]:
+                - heading "大田区→相模原 精密部品配送" [level=3] [ref=e88]
+                - generic [ref=e89]: ¥20,000
+              - generic [ref=e90]:
+                - img [ref=e91]
+                - generic [ref=e95]: 高橋製作所
+                - generic [ref=e96]:
+                  - img [ref=e97]
+                  - text: "4.7"
+              - generic [ref=e99]:
+                - generic [ref=e100]:
+                  - img [ref=e101]
+                  - generic [ref=e104]: 東京都大田区蒲田5-13-14 → 神奈川県相模原市中央区中央2-11-15
+                - generic [ref=e105]:
+                  - img [ref=e106]
+                  - generic [ref=e108]: 毎週月・水・金 07:00〜11:00
+              - generic [ref=e109]:
+                - generic [ref=e110]: 2t車
+                - generic [ref=e111]: 精密
+                - generic [ref=e112]: 12ヶ月
+                - generic [ref=e113]: 40.5km
+        - link "練馬→所沢 冷凍食品ルート配送 ¥16,000 山本ロジスティクス株式会社 4.3 東京都練馬区豊玉北6-12-1 → 埼玉県所沢市日吉町11-20 毎週月・木 05:00〜09:00 2t車 冷凍 3ヶ月 25.8km" [ref=e115] [cursor=pointer]:
+          - /url: /driver/jobs/job-103
+          - generic [ref=e117]:
+            - generic [ref=e118]:
+              - heading "練馬→所沢 冷凍食品ルート配送" [level=3] [ref=e119]
+              - generic [ref=e120]: ¥16,000
+            - generic [ref=e121]:
+              - img [ref=e122]
+              - generic [ref=e126]: 山本ロジスティクス株式会社
+              - generic [ref=e127]:
+                - img [ref=e128]
+                - text: "4.3"
+            - generic [ref=e130]:
+              - generic [ref=e131]:
+                - img [ref=e132]
+                - generic [ref=e135]: 東京都練馬区豊玉北6-12-1 → 埼玉県所沢市日吉町11-20
+              - generic [ref=e136]:
+                - img [ref=e137]
+                - generic [ref=e139]: 毎週月・木 05:00〜09:00
+            - generic [ref=e140]:
+              - generic [ref=e141]: 2t車
+              - generic [ref=e142]: 冷凍
+              - generic [ref=e143]: 3ヶ月
+              - generic [ref=e144]: 25.8km
+        - link "墨田区→柏 軽貨物EC配送 ¥10,000 高橋製作所 4.7 東京都墨田区押上1-1-2 → 千葉県柏市柏1-1-11 毎週水・土 08:00〜13:00 軽車 常温 6ヶ月 30.2km" [ref=e146] [cursor=pointer]:
+          - /url: /driver/jobs/job-104
+          - generic [ref=e148]:
+            - generic [ref=e149]:
+              - heading "墨田区→柏 軽貨物EC配送" [level=3] [ref=e150]
+              - generic [ref=e151]: ¥10,000
+            - generic [ref=e152]:
+              - img [ref=e153]
+              - generic [ref=e157]: 高橋製作所
+              - generic [ref=e158]:
+                - img [ref=e159]
+                - text: "4.7"
+            - generic [ref=e161]:
+              - generic [ref=e162]:
+                - img [ref=e163]
+                - generic [ref=e166]: 東京都墨田区押上1-1-2 → 千葉県柏市柏1-1-11
+              - generic [ref=e167]:
+                - img [ref=e168]
+                - generic [ref=e170]: 毎週水・土 08:00〜13:00
+            - generic [ref=e171]:
+              - generic [ref=e172]: 軽車
+              - generic [ref=e173]: 常温
+              - generic [ref=e174]: 6ヶ月
+              - generic [ref=e175]: 30.2km
+    - navigation [ref=e176]:
+      - generic [ref=e177]:
+        - link "探す" [ref=e178] [cursor=pointer]:
+          - /url: /driver
+          - img [ref=e179]
+          - generic [ref=e182]: 探す
+        - link "マイ案件" [ref=e183] [cursor=pointer]:
+          - /url: /driver/my-jobs
+          - img [ref=e184]
+          - generic [ref=e187]: マイ案件
+        - link "メッセージ" [ref=e188] [cursor=pointer]:
+          - /url: /driver/messages
+          - img [ref=e189]
+          - generic [ref=e191]: メッセージ
+        - link "マイページ" [ref=e192] [cursor=pointer]:
+          - /url: /driver/profile
+          - img [ref=e193]
+          - generic [ref=e196]: マイページ
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e202] [cursor=pointer]:
+    - img [ref=e203]
