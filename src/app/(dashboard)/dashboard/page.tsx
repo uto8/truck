@@ -57,7 +57,7 @@ export default function DashboardPage() {
   return (
     <div className="space-y-6">
       {/* ウェルカムバナー */}
-      <div className="rounded-2xl bg-gradient-to-r from-blue-600 to-indigo-600 p-6 text-white">
+      <div className="rounded-lg bg-[#0081e8] p-6 text-white">
         <p className="text-sm opacity-80">{greeting}</p>
         <h1 className="text-2xl font-bold mt-0.5">
           {mockCurrentUser.company_name || mockCurrentUser.name}

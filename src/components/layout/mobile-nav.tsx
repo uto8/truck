@@ -30,7 +30,7 @@ export function MobileSidebar() {
   return (
     <div>
       <div className="flex h-16 items-center gap-2 border-b px-6">
-        <Truck className="h-6 w-6 text-blue-600" />
+        <Truck className="h-6 w-6 text-[#0081e8]" />
         <span className="text-lg font-bold">配送マッチング</span>
       </div>
       <nav className="space-y-1 p-4">
@@ -44,7 +44,7 @@ export function MobileSidebar() {
               className={cn(
                 "flex items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors",
                 isActive
-                  ? "bg-blue-50 text-blue-700"
+                  ? "bg-[#f0f7ff] text-[#0081e8] font-bold"
                   : "text-gray-600 hover:bg-gray-100 hover:text-gray-900"
               )}
             >

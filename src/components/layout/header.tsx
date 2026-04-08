@@ -26,7 +26,7 @@ export function Header({ userName }: HeaderProps) {
   const [sheetOpen, setSheetOpen] = useState(false);
 
   return (
-    <header className="flex h-16 items-center justify-between border-b bg-white px-4 lg:px-6">
+    <header className="flex h-16 items-center justify-between border-b bg-white px-4 lg:px-6 shadow-[0_1px_3px_rgba(0,0,0,0.06)]">
       <div className="lg:hidden">
         <Sheet open={sheetOpen} onOpenChange={setSheetOpen}>
           <SheetTrigger
@@ -61,7 +61,7 @@ export function Header({ userName }: HeaderProps) {
           <DropdownMenuTrigger
             render={
               <Button variant="ghost" className="gap-2 rounded-full px-2">
-                <Avatar className="h-8 w-8 bg-gradient-to-br from-blue-500 to-indigo-600">
+                <Avatar className="h-8 w-8 bg-[#0081e8]">
                   <AvatarFallback className="text-xs text-white bg-transparent">{initials}</AvatarFallback>
                 </Avatar>
                 <span className="hidden text-sm font-medium sm:inline-block">

@@ -13,9 +13,9 @@ interface KpiCardProps {
 
 const colorMap = {
   blue: {
-    bg: "bg-blue-50",
-    icon: "bg-blue-100 text-blue-600",
-    value: "text-blue-700",
+    bg: "bg-[#f0f7ff]",
+    icon: "bg-[#f0f7ff] text-[#0081e8]",
+    value: "text-[#0081e8]",
   },
   green: {
     bg: "bg-emerald-50",
@@ -45,7 +45,7 @@ export function KpiCard({
   const c = colorMap[color];
 
   return (
-    <Card className="overflow-hidden border-none shadow-sm hover:shadow-md transition-shadow">
+    <Card className="overflow-hidden border border-gray-100 shadow-[0_0_6px_rgba(0,0,0,0.08)] hover:shadow-[0_0_16px_rgba(0,0,0,0.1)] transition-shadow">
       <CardContent className={cn("p-5", c.bg)}>
         <div className="flex items-start justify-between">
           <div>
@@ -66,7 +66,7 @@ export function KpiCard({
               </p>
             )}
           </div>
-          <div className={cn("rounded-xl p-2.5", c.icon)}>
+          <div className={cn("rounded-lg p-2.5", c.icon)}>
             <Icon className="h-5 w-5" />
           </div>
         </div>

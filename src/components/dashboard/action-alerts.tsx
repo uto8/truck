@@ -16,8 +16,8 @@ interface ActionAlertsProps {
 const alertConfig = {
   new_applicant: {
     icon: UserPlus,
-    bg: "bg-blue-50",
-    iconColor: "text-blue-600",
+    bg: "bg-[#f0f7ff]",
+    iconColor: "text-[#0081e8]",
   },
   upcoming_delivery: {
     icon: Clock,
@@ -61,7 +61,7 @@ export function ActionAlerts({ alerts }: ActionAlertsProps) {
                 <Link
                   key={alert.id}
                   href={alert.href}
-                  className="flex items-center gap-3 rounded-xl border p-3 hover:bg-gray-50 transition-colors group"
+                  className="flex items-center gap-3 rounded-lg border p-3 hover:bg-gray-50 transition-colors group"
                 >
                   <div
                     className={`rounded-lg p-2 ${config.bg}`}

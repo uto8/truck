@@ -44,7 +44,7 @@ export function RecentDeliveries({ deliveries }: RecentDeliveriesProps) {
             {deliveries.map((delivery) => (
               <div
                 key={delivery.id}
-                className="flex items-center justify-between rounded-xl border p-3 hover:bg-gray-50 transition-colors"
+                className="flex items-center justify-between rounded-lg border p-3 hover:bg-gray-50 transition-colors"
               >
                 <div>
                   <p className="text-sm font-medium">{delivery.jobTitle}</p>
