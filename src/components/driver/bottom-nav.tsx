@@ -29,13 +29,13 @@ export function BottomNav() {
               href={item.href}
               className={cn(
                 "flex flex-1 flex-col items-center gap-0.5 py-2.5 text-[11px] font-medium transition-colors",
-                isActive ? "text-blue-600" : "text-gray-400"
+                isActive ? "text-[#0081e8]" : "text-gray-400"
               )}
             >
               <div
                 className={cn(
                   "rounded-full p-1 transition-colors",
-                  isActive && "bg-blue-50"
+                  isActive && "bg-[#f0f7ff]"
                 )}
               >
                 <item.icon className={cn("h-5 w-5", isActive && "stroke-[2.5px]")} />

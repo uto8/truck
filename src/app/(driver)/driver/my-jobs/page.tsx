@@ -147,7 +147,7 @@ function EmptyState({ message }: { message: string }) {
       <p className="text-gray-500 text-sm">{message}</p>
       <Link
         href="/driver"
-        className="text-blue-600 text-sm mt-2 hover:underline"
+        className="text-[#0081e8] text-sm mt-2 hover:underline"
       >
         案件を探す →
       </Link>

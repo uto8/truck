@@ -102,13 +102,13 @@ export default function DriverJobDetailPage() {
           <CardContent className="p-4">
             <h2 className="text-lg font-bold mb-1">{job.title}</h2>
             <div className="flex items-baseline gap-2 mb-3">
-              <span className="text-2xl font-bold text-blue-600">
+              <span className="text-2xl font-bold text-[#0081e8]">
                 ¥{job.reward_per_trip.toLocaleString()}
               </span>
               <span className="text-sm text-gray-500">/ 回</span>
               <span className="ml-auto text-sm text-gray-500">
                 月収目安:{" "}
-                <span className="font-semibold text-blue-600">
+                <span className="font-semibold text-[#0081e8]">
                   ¥{monthlyEstimate.toLocaleString()}
                 </span>
               </span>
@@ -206,7 +206,7 @@ export default function DriverJobDetailPage() {
           <CardContent className="space-y-3">
             <div className="flex items-start gap-3">
               <div className="flex flex-col items-center">
-                <div className="h-3 w-3 rounded-full bg-blue-600" />
+                <div className="h-3 w-3 rounded-full bg-[#0081e8]" />
                 <div className="h-8 w-0.5 bg-gray-300" />
                 <div className="h-3 w-3 rounded-full bg-red-500" />
               </div>

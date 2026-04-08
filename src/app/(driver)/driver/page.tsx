@@ -43,7 +43,7 @@ export default function DriverHomePage() {
     <div>
       {/* ヘッダー */}
       <div className="sticky top-0 z-40">
-        <div className="bg-gradient-to-r from-blue-600 to-indigo-600 px-4 pt-4 pb-5">
+        <div className="bg-[#0081e8] px-4 pt-4 pb-5">
           <div className="flex items-center justify-between mb-3">
             <div>
               <p className="text-blue-100 text-xs">こんにちは、{mockCurrentDriver.name}さん</p>
@@ -62,7 +62,7 @@ export default function DriverHomePage() {
                 placeholder="エリア・キーワードで検索"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                className="pl-9 bg-white/10 border-white/20 text-white placeholder:text-blue-200 focus:bg-white focus:text-gray-900 focus:placeholder:text-gray-400 transition-colors"
+                className="pl-9 bg-white/10 border-white/20 text-white placeholder:text-blue-100 focus:bg-white focus:text-gray-900 focus:placeholder:text-gray-400 transition-colors"
               />
             </div>
             <Button
