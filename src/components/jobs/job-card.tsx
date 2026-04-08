@@ -17,7 +17,7 @@ export function JobCard({ job }: JobCardProps) {
 
   return (
     <Link href={`/jobs/${job.id}`}>
-      <Card className="hover:shadow-md transition-shadow cursor-pointer border-none shadow-sm">
+      <Card className="hover:shadow-[0_0_16px_rgba(0,0,0,0.1)] transition-shadow cursor-pointer border border-gray-100 shadow-[0_0_6px_rgba(0,0,0,0.08)]">
         <CardContent className="p-4">
           <div className="flex items-start justify-between">
             <div className="flex-1">
@@ -64,7 +64,7 @@ export function JobCard({ job }: JobCardProps) {
             </div>
 
             {job.applicant_count !== undefined && job.applicant_count > 0 && (
-              <div className="flex items-center gap-1 text-blue-600">
+              <div className="flex items-center gap-1 text-[#0081e8]">
                 <Users className="h-4 w-4" />
                 <span className="text-sm font-medium">
                   {job.applicant_count}

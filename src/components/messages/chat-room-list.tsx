@@ -47,7 +47,7 @@ export function ChatRoomList({ rooms }: ChatRoomListProps) {
             )}
           </div>
           {room.unreadCount > 0 && (
-            <Badge className="bg-blue-600 text-white shrink-0">
+            <Badge className="bg-[#0081e8] text-white shrink-0">
               {room.unreadCount}
             </Badge>
           )}

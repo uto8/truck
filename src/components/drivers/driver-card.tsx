@@ -49,7 +49,7 @@ export function DriverCard({
               </span>
               {profile.has_refrigeration && (
                 <span className="flex items-center gap-1">
-                  <Snowflake className="h-3.5 w-3.5 text-blue-500" />
+                  <Snowflake className="h-3.5 w-3.5 text-[#0081e8]" />
                   冷蔵冷凍
                 </span>
               )}

@@ -8,8 +8,8 @@ export default function TrackingPage() {
 
       <Card>
         <CardContent className="flex flex-col items-center justify-center py-16">
-          <div className="mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-blue-50">
-            <MapPin className="h-8 w-8 text-blue-400" />
+          <div className="mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-[#f0f7ff]">
+            <MapPin className="h-8 w-8 text-[#0081e8]" />
           </div>
           <h2 className="text-lg font-semibold text-gray-700">Coming Soon</h2>
           <p className="text-sm text-gray-500 mt-2 text-center max-w-md">

@@ -74,7 +74,7 @@ export default function NewJobPage() {
             <div
               className={`flex h-8 w-8 items-center justify-center rounded-full text-sm font-medium ${
                 i <= step
-                  ? "bg-blue-600 text-white"
+                  ? "bg-[#0081e8] text-white"
                   : "bg-gray-200 text-gray-500"
               }`}
             >
@@ -82,7 +82,7 @@ export default function NewJobPage() {
             </div>
             <span
               className={`text-sm hidden sm:inline ${
-                i <= step ? "text-blue-600 font-medium" : "text-gray-400"
+                i <= step ? "text-[#0081e8] font-medium" : "text-gray-400"
               }`}
             >
               {label}
@@ -90,7 +90,7 @@ export default function NewJobPage() {
             {i < STEPS.length - 1 && (
               <div
                 className={`h-0.5 w-4 sm:w-8 ${
-                  i < step ? "bg-blue-600" : "bg-gray-200"
+                  i < step ? "bg-[#0081e8]" : "bg-gray-200"
                 }`}
               />
             )}
