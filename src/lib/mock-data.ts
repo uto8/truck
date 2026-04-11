@@ -358,7 +358,44 @@ export const mockDeliveries: (Delivery & {
     job_title: "新宿→さいたま 精密機器配送",
     driver_name: "山田 花子",
   },
+  {
+    id: "del-006",
+    match_id: "match-003",
+    scheduled_date: "2026-03-30",
+    scheduled_time: "10:00",
+    checked_in_at: "2026-03-30T09:58:00Z",
+    completed_at: "2026-03-30T13:15:00Z",
+    status: "completed",
+    gps_log: null,
+    photo_urls: [],
+    reward_amount: 22000,
+    job_title: "新宿→さいたま 精密機器配送",
+    driver_name: "山田 花子",
+  },
+  {
+    id: "del-007",
+    match_id: "match-003",
+    scheduled_date: "2026-03-27",
+    scheduled_time: "10:00",
+    checked_in_at: "2026-03-27T10:02:00Z",
+    completed_at: "2026-03-27T13:30:00Z",
+    status: "completed",
+    gps_log: null,
+    photo_urls: [],
+    reward_amount: 22000,
+    job_title: "新宿→さいたま 精密機器配送",
+    driver_name: "山田 花子",
+  },
 ];
+
+// 評価待ちの配送ID（モック）— このIDの配送は「未レビュー」として扱う
+export const mockUnreviewedDeliveryIds = new Set<string>([
+  "del-001",
+  "del-002",
+  "del-004",
+  "del-006",
+  "del-007",
+]);
 
 // ========== 決済 ==========
 export const mockPayments: (Payment & {

@@ -1,0 +1,268 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e193]:
+      - generic [ref=e194]:
+        - img [ref=e196]
+        - generic [ref=e201]: 配送マッチング
+      - navigation [ref=e202]:
+        - link [ref=e244] [cursor=pointer]:
+          - /url: /dashboard
+          - img [ref=e204]
+          - text: ダッシュボード
+        - link [ref=e245] [cursor=pointer]:
+          - /url: /jobs
+          - img [ref=e210]
+          - text: 案件管理
+        - link [ref=e246] [cursor=pointer]:
+          - /url: /drivers
+          - img [ref=e215]
+          - text: ドライバー管理
+        - link [ref=e247] [cursor=pointer]:
+          - /url: /tracking
+          - img [ref=e221]
+          - text: 配送トラッキング
+        - link [ref=e248] [cursor=pointer]:
+          - /url: /billing
+          - img [ref=e225]
+          - text: 請求・支払い
+        - link [ref=e249] [cursor=pointer]:
+          - /url: /messages
+          - img [ref=e228]
+          - text: メッセージ
+        - link [ref=e250] [cursor=pointer]:
+          - /url: /settings
+          - img [ref=e231]
+          - text: 設定
+      - generic [ref=e235]:
+        - paragraph [ref=e236]: 荷主管理画面
+        - paragraph [ref=e237]: v1.0
+    - generic [ref=e3]:
+      - banner [ref=e4]:
+        - generic [ref=e7]:
+          - button [ref=e251]:
+            - img
+            - generic [ref=e9]: "2"
+          - button [ref=e252]:
+            - generic [ref=e12]: 田中
+            - generic [ref=e239]: 田中 太郎
+      - main [ref=e13]:
+        - generic [ref=e14]:
+          - generic [ref=e15]:
+            - paragraph [ref=e16]: おはようございます
+            - heading [level=1] [ref=e253]: 田中運送株式会社
+            - paragraph [ref=e18]: 本日の配送予定やアクションを確認しましょう
+          - generic [ref=e19]:
+            - generic [ref=e22]:
+              - generic [ref=e23]:
+                - paragraph [ref=e24]: 稼働中の案件
+                - paragraph [ref=e25]: "2"
+              - img [ref=e27]
+            - generic [ref=e33]:
+              - generic [ref=e34]:
+                - paragraph [ref=e35]: 契約中ドライバー
+                - paragraph [ref=e36]: "1"
+              - img [ref=e38]
+            - generic [ref=e45]:
+              - generic [ref=e46]:
+                - paragraph [ref=e47]: 完了配送数
+                - paragraph [ref=e48]: "5"
+              - img [ref=e50]
+            - generic [ref=e55]:
+              - generic [ref=e56]:
+                - paragraph [ref=e57]: 未払い請求
+                - paragraph [ref=e58]: "1"
+              - img [ref=e60]
+          - generic [ref=e62]:
+            - generic [ref=e63]:
+              - generic [ref=e65]:
+                - img [ref=e67]
+                - generic [ref=e72]: 最近の配送
+              - generic [ref=e74]:
+                - generic [ref=e75]:
+                  - generic [ref=e76]:
+                    - paragraph [ref=e77]: 新宿→さいたま 精密機器配送
+                    - paragraph [ref=e78]: 山田 花子 ・ 2026-04-10
+                  - generic [ref=e79]: 予定
+                - generic [ref=e80]:
+                  - generic [ref=e81]:
+                    - paragraph [ref=e82]: 新宿→さいたま 精密機器配送
+                    - paragraph [ref=e83]: 山田 花子 ・ 2026-04-08
+                  - generic [ref=e84]: 完了
+                - generic [ref=e85]:
+                  - generic [ref=e86]:
+                    - paragraph [ref=e87]: 新宿→さいたま 精密機器配送
+                    - paragraph [ref=e88]: 山田 花子 ・ 2026-04-06
+                  - generic [ref=e89]: 完了
+                - generic [ref=e90]:
+                  - generic [ref=e91]:
+                    - paragraph [ref=e92]: 新宿→さいたま 精密機器配送
+                    - paragraph [ref=e93]: 山田 花子 ・ 2026-04-03
+                  - generic [ref=e94]: 完了
+                - generic [ref=e95]:
+                  - generic [ref=e96]:
+                    - paragraph [ref=e97]: 新宿→さいたま 精密機器配送
+                    - paragraph [ref=e98]: 山田 花子 ・ 2026-04-01
+                  - generic [ref=e99]: 未実施
+            - generic [ref=e100]:
+              - generic [ref=e102]:
+                - img [ref=e104]
+                - generic [ref=e106]: アクション
+                - generic [ref=e107]: "2"
+              - generic [ref=e109]:
+                - link [ref=e254] [cursor=pointer]:
+                  - /url: /jobs/job-001
+                  - img [ref=e112]
+                  - generic [ref=e115]: 「東京→横浜 冷蔵食品定期配送」に鈴木 一郎さんから応募があります
+                  - img [ref=e116]
+                - link [ref=e255] [cursor=pointer]:
+                  - /url: /jobs/job-001
+                  - img [ref=e120]
+                  - generic [ref=e123]: 「東京→横浜 冷蔵食品定期配送」に佐藤 健太さんから応募があります
+                  - img [ref=e124]
+          - generic [ref=e126]:
+            - generic [ref=e128]:
+              - generic [ref=e129]:
+                - img [ref=e131]
+                - generic [ref=e135]: 評価待ちの配送
+              - generic [ref=e136]: 5件
+            - generic [ref=e138]:
+              - generic [ref=e139]:
+                - generic [ref=e141]: 山田
+                - generic [ref=e142]:
+                  - paragraph [ref=e143]: 山田 花子
+                  - paragraph [ref=e144]: 新宿→さいたま 精密機器配送
+                  - paragraph [ref=e145]: 2026-04-08 配送完了
+                - button [ref=e256]: 評価する
+              - generic [ref=e147]:
+                - generic [ref=e149]: 山田
+                - generic [ref=e150]:
+                  - paragraph [ref=e151]: 山田 花子
+                  - paragraph [ref=e152]: 新宿→さいたま 精密機器配送
+                  - paragraph [ref=e153]: 2026-04-06 配送完了
+                - button [ref=e257]: 評価する
+              - generic [ref=e155]:
+                - generic [ref=e157]: 山田
+                - generic [ref=e158]:
+                  - paragraph [ref=e159]: 山田 花子
+                  - paragraph [ref=e160]: 新宿→さいたま 精密機器配送
+                  - paragraph [ref=e161]: 2026-04-03 配送完了
+                - button [ref=e258]: 評価する
+              - generic [ref=e163]:
+                - generic [ref=e165]: 山田
+                - generic [ref=e166]:
+                  - paragraph [ref=e167]: 山田 花子
+                  - paragraph [ref=e168]: 新宿→さいたま 精密機器配送
+                  - paragraph [ref=e169]: 2026-03-30 配送完了
+                - button [ref=e259]: 評価する
+              - generic [ref=e171]:
+                - generic [ref=e173]: 山田
+                - generic [ref=e174]:
+                  - paragraph [ref=e175]: 山田 花子
+                  - paragraph [ref=e176]: 新宿→さいたま 精密機器配送
+                  - paragraph [ref=e177]: 2026-03-27 配送完了
+                - button [ref=e260]: 評価する
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e240] [cursor=pointer]:
+    - img [ref=e241]
+  - alert [ref=e192]
+  - dialog "ドライバーを評価" [ref=e264]:
+    - generic [ref=e265]:
+      - heading "ドライバーを評価" [level=2] [ref=e266]
+      - paragraph [ref=e267]: 配送完了後のドライバー評価は、他の荷主の選定と報酬算定に反映されます
+    - generic [ref=e268]:
+      - generic [ref=e270]: 山田
+      - generic [ref=e271]:
+        - paragraph [ref=e272]: 山田 花子
+        - paragraph [ref=e273]: 新宿→さいたま 精密機器配送
+        - paragraph [ref=e274]: 2026-04-08
+    - generic [ref=e275]:
+      - generic [ref=e276]:
+        - generic [ref=e277]:
+          - paragraph [ref=e278]: 時間遵守
+          - generic [ref=e279]: "5.0"
+        - paragraph [ref=e280]: 集荷・配達の時間は正確でしたか？
+        - radiogroup "評価" [ref=e281]:
+          - radio "1点" [ref=e282] [cursor=pointer]:
+            - img [ref=e283]
+          - radio "2点" [ref=e285] [cursor=pointer]:
+            - img [ref=e286]
+          - radio "3点" [ref=e288] [cursor=pointer]:
+            - img [ref=e289]
+          - radio "4点" [ref=e291] [cursor=pointer]:
+            - img [ref=e292]
+          - radio "5点" [checked] [ref=e294] [cursor=pointer]:
+            - img [ref=e295]
+      - generic [ref=e297]:
+        - generic [ref=e298]:
+          - paragraph [ref=e299]: 荷扱い
+          - generic [ref=e300]: "5.0"
+        - paragraph [ref=e301]: 荷物の取り扱いは丁寧でしたか？
+        - radiogroup "評価" [ref=e302]:
+          - radio "1点" [ref=e303] [cursor=pointer]:
+            - img [ref=e304]
+          - radio "2点" [ref=e306] [cursor=pointer]:
+            - img [ref=e307]
+          - radio "3点" [ref=e309] [cursor=pointer]:
+            - img [ref=e310]
+          - radio "4点" [ref=e312] [cursor=pointer]:
+            - img [ref=e313]
+          - radio "5点" [checked] [ref=e315] [cursor=pointer]:
+            - img [ref=e316]
+      - generic [ref=e318]:
+        - generic [ref=e319]:
+          - paragraph [ref=e320]: マナー
+          - generic [ref=e321]: "5.0"
+        - paragraph [ref=e322]: 接客・身だしなみは適切でしたか？
+        - radiogroup "評価" [ref=e323]:
+          - radio "1点" [ref=e324] [cursor=pointer]:
+            - img [ref=e325]
+          - radio "2点" [ref=e327] [cursor=pointer]:
+            - img [ref=e328]
+          - radio "3点" [ref=e330] [cursor=pointer]:
+            - img [ref=e331]
+          - radio "4点" [ref=e333] [cursor=pointer]:
+            - img [ref=e334]
+          - radio "5点" [checked] [active] [ref=e336] [cursor=pointer]:
+            - img [ref=e337]
+      - generic [ref=e339]:
+        - generic [ref=e340]:
+          - paragraph [ref=e341]: コミュニケーション
+          - generic [ref=e342]: "-"
+        - paragraph [ref=e343]: 連絡・報告はスムーズでしたか？
+        - radiogroup "評価" [ref=e344]:
+          - radio "1点" [ref=e345] [cursor=pointer]:
+            - img [ref=e346]
+          - radio "2点" [ref=e348] [cursor=pointer]:
+            - img [ref=e349]
+          - radio "3点" [ref=e351] [cursor=pointer]:
+            - img [ref=e352]
+          - radio "4点" [ref=e354] [cursor=pointer]:
+            - img [ref=e355]
+          - radio "5点" [ref=e357] [cursor=pointer]:
+            - img [ref=e358]
+      - generic [ref=e360]:
+        - generic [ref=e361]:
+          - paragraph [ref=e362]: 安全運転
+          - generic [ref=e363]: "-"
+        - paragraph [ref=e364]: 無事故・安全な運転でしたか？
+        - radiogroup "評価" [ref=e365]:
+          - radio "1点" [ref=e366] [cursor=pointer]:
+            - img [ref=e367]
+          - radio "2点" [ref=e369] [cursor=pointer]:
+            - img [ref=e370]
+          - radio "3点" [ref=e372] [cursor=pointer]:
+            - img [ref=e373]
+          - radio "4点" [ref=e375] [cursor=pointer]:
+            - img [ref=e376]
+          - radio "5点" [ref=e378] [cursor=pointer]:
+            - img [ref=e379]
+      - generic [ref=e381]:
+        - text: コメント（任意）
+        - textbox "良かった点・改善してほしい点をお書きください" [ref=e382]
+        - paragraph [ref=e383]: 0/300
+    - generic [ref=e384]:
+      - button "キャンセル" [ref=e385]
+      - button "評価を送信" [disabled]
+    - button "Close" [ref=e386]:
+      - img
+      - generic [ref=e387]: Close

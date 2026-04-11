@@ -13,10 +13,13 @@ import {
 } from "lucide-react";
 import { LICENSE_TYPES, VEHICLE_TYPES } from "@/lib/constants";
 import { mockCurrentDriver } from "@/lib/mock-data";
+import { getDriverRating } from "@/lib/driver-ratings";
+import { RatingRadarChart } from "@/components/driver/rating-radar-chart";
 
 export default function DriverProfilePage() {
   const driver = mockCurrentDriver;
   const profile = driver.profile;
+  const rating = getDriverRating(driver.id);
 
   return (
     <div>
@@ -61,6 +64,28 @@ export default function DriverProfilePage() {
             </div>
           </CardContent>
         </Card>
+
+        {/* 能力評価（レーダーチャート） */}
+        {rating && (
+          <Card>
+            <CardHeader className="pb-2 flex flex-row items-center justify-between">
+              <CardTitle className="text-sm text-gray-500">
+                能力評価
+              </CardTitle>
+              <div className="flex items-center gap-1 text-sm">
+                <Star className="h-4 w-4 text-yellow-500 fill-yellow-500" />
+                <span className="font-semibold">{rating.overall.toFixed(1)}</span>
+                <span className="text-gray-500">/ 5.0</span>
+              </div>
+            </CardHeader>
+            <CardContent className="pt-0">
+              <RatingRadarChart data={rating.axes} />
+              <p className="text-center text-xs text-gray-500 mt-1">
+                直近 {rating.sample_size} 件の配送評価に基づく
+              </p>
+            </CardContent>
+          </Card>
+        )}
 
         {/* 車両・免許情報 */}
         <Card>

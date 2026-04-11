@@ -1,0 +1,77 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - img [ref=e6]
+        - generic [ref=e11]: 配送マッチング
+      - navigation [ref=e12]:
+        - link "ダッシュボード" [ref=e13] [cursor=pointer]:
+          - /url: /dashboard
+          - img [ref=e14]
+          - text: ダッシュボード
+        - link "案件管理" [ref=e19] [cursor=pointer]:
+          - /url: /jobs
+          - img [ref=e20]
+          - text: 案件管理
+        - link "ドライバー管理" [ref=e24] [cursor=pointer]:
+          - /url: /drivers
+          - img [ref=e25]
+          - text: ドライバー管理
+        - link "配送トラッキング" [ref=e30] [cursor=pointer]:
+          - /url: /tracking
+          - img [ref=e31]
+          - text: 配送トラッキング
+        - link "請求・支払い" [ref=e34] [cursor=pointer]:
+          - /url: /billing
+          - img [ref=e35]
+          - text: 請求・支払い
+        - link "メッセージ" [ref=e37] [cursor=pointer]:
+          - /url: /messages
+          - img [ref=e38]
+          - text: メッセージ
+        - link "設定" [ref=e40] [cursor=pointer]:
+          - /url: /settings
+          - img [ref=e41]
+          - text: 設定
+      - generic [ref=e45]:
+        - paragraph [ref=e46]: 荷主管理画面
+        - paragraph [ref=e47]: v1.0
+    - generic [ref=e48]:
+      - banner [ref=e49]:
+        - generic [ref=e50]:
+          - button "2" [ref=e51]:
+            - img
+            - generic [ref=e52]: "2"
+          - button "田中 田中 太郎" [ref=e53]:
+            - generic [ref=e55]: 田中
+            - generic [ref=e56]: 田中 太郎
+      - main [ref=e57]:
+        - generic [ref=e58]:
+          - heading "設定" [level=1] [ref=e59]
+          - generic [ref=e60]:
+            - tablist [ref=e61]:
+              - tab "企業情報" [selected] [ref=e62]
+              - tab "通知設定" [ref=e63]
+              - tab "アカウント" [ref=e64]
+            - tabpanel "企業情報" [ref=e65]:
+              - generic [ref=e66]:
+                - generic [ref=e68]: プロフィール編集
+                - generic [ref=e70]:
+                  - generic [ref=e71]:
+                    - generic [ref=e72]: 氏名（担当者名）
+                    - textbox "氏名（担当者名）" [ref=e73]: 田中 太郎
+                  - generic [ref=e74]:
+                    - generic [ref=e75]: 法人名
+                    - textbox "法人名" [ref=e76]: 田中運送株式会社
+                  - generic [ref=e77]:
+                    - generic [ref=e78]: 電話番号
+                    - textbox "電話番号" [ref=e79]: "09012345678"
+                  - generic [ref=e80]:
+                    - generic [ref=e81]: メールアドレス
+                    - textbox [disabled]: tanaka@example.com
+                    - paragraph [ref=e82]: メールアドレスは変更できません
+                  - button "保存" [ref=e83]
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e89] [cursor=pointer]:
+    - img [ref=e90]
+  - alert [ref=e93]

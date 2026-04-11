@@ -1,0 +1,12 @@
+[     605ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[     777ms] [LOG] [HMR] connected @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[    1008ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[    1992ms] [LOG] [Fast Refresh] done in 1086ms @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[    5283ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[    5341ms] [LOG] [Fast Refresh] done in 159ms @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[   66313ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[   66518ms] [LOG] [Fast Refresh] done in 285ms @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[   72248ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[   72558ms] [LOG] [Fast Refresh] done in 383ms @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[   84180ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[   84235ms] [LOG] [Fast Refresh] done in 45ms @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431

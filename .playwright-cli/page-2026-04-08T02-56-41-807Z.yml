@@ -1,0 +1,64 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - img [ref=e6]
+        - generic [ref=e11]: 配送マッチング
+      - navigation [ref=e12]:
+        - link "ダッシュボード" [ref=e13] [cursor=pointer]:
+          - /url: /dashboard
+          - img [ref=e14]
+          - text: ダッシュボード
+        - link "案件管理" [ref=e19] [cursor=pointer]:
+          - /url: /jobs
+          - img [ref=e20]
+          - text: 案件管理
+        - link "ドライバー管理" [ref=e24] [cursor=pointer]:
+          - /url: /drivers
+          - img [ref=e25]
+          - text: ドライバー管理
+        - link "配送トラッキング" [ref=e30] [cursor=pointer]:
+          - /url: /tracking
+          - img [ref=e31]
+          - text: 配送トラッキング
+        - link "請求・支払い" [ref=e34] [cursor=pointer]:
+          - /url: /billing
+          - img [ref=e35]
+          - text: 請求・支払い
+        - link "メッセージ" [ref=e37] [cursor=pointer]:
+          - /url: /messages
+          - img [ref=e38]
+          - text: メッセージ
+        - link "設定" [ref=e40] [cursor=pointer]:
+          - /url: /settings
+          - img [ref=e41]
+          - text: 設定
+      - generic [ref=e45]:
+        - paragraph [ref=e46]: 荷主管理画面
+        - paragraph [ref=e47]: v1.0
+    - generic [ref=e48]:
+      - banner [ref=e49]:
+        - generic [ref=e50]:
+          - button "2" [ref=e51]:
+            - img
+            - generic [ref=e52]: "2"
+          - button "田中 田中 太郎" [ref=e53]:
+            - generic [ref=e55]: 田中
+            - generic [ref=e56]: 田中 太郎
+      - main [ref=e57]:
+        - generic [ref=e58]:
+          - heading "メッセージ" [level=1] [ref=e59]
+          - link "山田 山田 花子 4月8日 新宿→さいたま 精密機器配送 ありがとうございます。お気をつけて！ 1" [ref=e62] [cursor=pointer]:
+            - /url: /messages/match-003
+            - generic [ref=e64]: 山田
+            - generic [ref=e65]:
+              - generic [ref=e66]:
+                - paragraph [ref=e67]: 山田 花子
+                - generic [ref=e68]: 4月8日
+              - paragraph [ref=e69]: 新宿→さいたま 精密機器配送
+              - paragraph [ref=e70]: ありがとうございます。お気をつけて！
+            - generic [ref=e71]: "1"
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e77] [cursor=pointer]:
+    - img [ref=e78]
+  - alert [ref=e81]

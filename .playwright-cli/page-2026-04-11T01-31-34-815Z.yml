@@ -1,0 +1,166 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e193]:
+      - generic [ref=e194]:
+        - img [ref=e196]
+        - generic [ref=e201]: 配送マッチング
+      - navigation [ref=e202]:
+        - link "ダッシュボード" [ref=e401] [cursor=pointer]:
+          - /url: /dashboard
+          - img [ref=e204]
+          - text: ダッシュボード
+        - link "案件管理" [ref=e402] [cursor=pointer]:
+          - /url: /jobs
+          - img [ref=e210]
+          - text: 案件管理
+        - link "ドライバー管理" [ref=e403] [cursor=pointer]:
+          - /url: /drivers
+          - img [ref=e215]
+          - text: ドライバー管理
+        - link "配送トラッキング" [ref=e404] [cursor=pointer]:
+          - /url: /tracking
+          - img [ref=e221]
+          - text: 配送トラッキング
+        - link "請求・支払い" [ref=e405] [cursor=pointer]:
+          - /url: /billing
+          - img [ref=e225]
+          - text: 請求・支払い
+        - link "メッセージ" [ref=e406] [cursor=pointer]:
+          - /url: /messages
+          - img [ref=e228]
+          - text: メッセージ
+        - link "設定" [ref=e407] [cursor=pointer]:
+          - /url: /settings
+          - img [ref=e231]
+          - text: 設定
+      - generic [ref=e235]:
+        - paragraph [ref=e236]: 荷主管理画面
+        - paragraph [ref=e237]: v1.0
+    - generic [ref=e3]:
+      - banner [ref=e4]:
+        - generic [ref=e7]:
+          - button "2" [ref=e408]:
+            - img
+            - generic [ref=e9]: "2"
+          - button "田中 田中 太郎" [ref=e409]:
+            - generic [ref=e12]: 田中
+            - generic [ref=e239]: 田中 太郎
+      - main [ref=e13]:
+        - generic [ref=e14]:
+          - generic [ref=e15]:
+            - paragraph [ref=e16]: おはようございます
+            - heading "田中運送株式会社" [level=1] [ref=e410]
+            - paragraph [ref=e18]: 本日の配送予定やアクションを確認しましょう
+          - generic [ref=e19]:
+            - generic [ref=e22]:
+              - generic [ref=e23]:
+                - paragraph [ref=e24]: 稼働中の案件
+                - paragraph [ref=e25]: "2"
+              - img [ref=e27]
+            - generic [ref=e33]:
+              - generic [ref=e34]:
+                - paragraph [ref=e35]: 契約中ドライバー
+                - paragraph [ref=e36]: "1"
+              - img [ref=e38]
+            - generic [ref=e45]:
+              - generic [ref=e46]:
+                - paragraph [ref=e47]: 完了配送数
+                - paragraph [ref=e48]: "5"
+              - img [ref=e50]
+            - generic [ref=e55]:
+              - generic [ref=e56]:
+                - paragraph [ref=e57]: 未払い請求
+                - paragraph [ref=e58]: "1"
+              - img [ref=e60]
+          - generic [ref=e62]:
+            - generic [ref=e63]:
+              - generic [ref=e65]:
+                - img [ref=e67]
+                - generic [ref=e72]: 最近の配送
+              - generic [ref=e74]:
+                - generic [ref=e75]:
+                  - generic [ref=e76]:
+                    - paragraph [ref=e77]: 新宿→さいたま 精密機器配送
+                    - paragraph [ref=e78]: 山田 花子 ・ 2026-04-10
+                  - generic [ref=e79]: 予定
+                - generic [ref=e80]:
+                  - generic [ref=e81]:
+                    - paragraph [ref=e82]: 新宿→さいたま 精密機器配送
+                    - paragraph [ref=e83]: 山田 花子 ・ 2026-04-08
+                  - generic [ref=e84]: 完了
+                - generic [ref=e85]:
+                  - generic [ref=e86]:
+                    - paragraph [ref=e87]: 新宿→さいたま 精密機器配送
+                    - paragraph [ref=e88]: 山田 花子 ・ 2026-04-06
+                  - generic [ref=e89]: 完了
+                - generic [ref=e90]:
+                  - generic [ref=e91]:
+                    - paragraph [ref=e92]: 新宿→さいたま 精密機器配送
+                    - paragraph [ref=e93]: 山田 花子 ・ 2026-04-03
+                  - generic [ref=e94]: 完了
+                - generic [ref=e95]:
+                  - generic [ref=e96]:
+                    - paragraph [ref=e97]: 新宿→さいたま 精密機器配送
+                    - paragraph [ref=e98]: 山田 花子 ・ 2026-04-01
+                  - generic [ref=e99]: 未実施
+            - generic [ref=e100]:
+              - generic [ref=e102]:
+                - img [ref=e104]
+                - generic [ref=e106]: アクション
+                - generic [ref=e107]: "2"
+              - generic [ref=e109]:
+                - link "「東京→横浜 冷蔵食品定期配送」に鈴木 一郎さんから応募があります" [ref=e411] [cursor=pointer]:
+                  - /url: /jobs/job-001
+                  - img [ref=e112]
+                  - generic [ref=e115]: 「東京→横浜 冷蔵食品定期配送」に鈴木 一郎さんから応募があります
+                  - img [ref=e116]
+                - link "「東京→横浜 冷蔵食品定期配送」に佐藤 健太さんから応募があります" [ref=e412] [cursor=pointer]:
+                  - /url: /jobs/job-001
+                  - img [ref=e120]
+                  - generic [ref=e123]: 「東京→横浜 冷蔵食品定期配送」に佐藤 健太さんから応募があります
+                  - img [ref=e124]
+          - generic [ref=e126]:
+            - generic [ref=e128]:
+              - generic [ref=e129]:
+                - img [ref=e131]
+                - generic [ref=e135]: 評価待ちの配送
+              - generic [ref=e136]: 4件
+            - generic [ref=e138]:
+              - generic [ref=e147]:
+                - generic [ref=e149]: 山田
+                - generic [ref=e150]:
+                  - paragraph [ref=e151]: 山田 花子
+                  - paragraph [ref=e152]: 新宿→さいたま 精密機器配送
+                  - paragraph [ref=e153]: 2026-04-06 配送完了
+                - button "評価する" [ref=e413]
+              - generic [ref=e155]:
+                - generic [ref=e157]: 山田
+                - generic [ref=e158]:
+                  - paragraph [ref=e159]: 山田 花子
+                  - paragraph [ref=e160]: 新宿→さいたま 精密機器配送
+                  - paragraph [ref=e161]: 2026-04-03 配送完了
+                - button "評価する" [ref=e414]
+              - generic [ref=e163]:
+                - generic [ref=e165]: 山田
+                - generic [ref=e166]:
+                  - paragraph [ref=e167]: 山田 花子
+                  - paragraph [ref=e168]: 新宿→さいたま 精密機器配送
+                  - paragraph [ref=e169]: 2026-03-30 配送完了
+                - button "評価する" [ref=e415]
+              - generic [ref=e171]:
+                - generic [ref=e173]: 山田
+                - generic [ref=e174]:
+                  - paragraph [ref=e175]: 山田 花子
+                  - paragraph [ref=e176]: 新宿→さいたま 精密機器配送
+                  - paragraph [ref=e177]: 2026-03-27 配送完了
+                - button "評価する" [ref=e416]
+  - region "Notifications alt+T":
+    - list:
+      - listitem [ref=e417]:
+        - img [ref=e419]
+        - generic [ref=e422]:
+          - generic [ref=e423]: 評価を送信しました
+          - generic [ref=e424]: 山田 花子さんへの評価 (平均 5.0) を送信しました
+  - button "Open Next.js Dev Tools" [ref=e240] [cursor=pointer]:
+    - img [ref=e241]
+  - alert [ref=e192]

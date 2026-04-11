@@ -1,0 +1,314 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - link "定期配送マッチング" [ref=e5] [cursor=pointer]:
+          - /url: /
+          - img [ref=e7]
+          - generic [ref=e12]: 定期配送マッチング
+        - navigation [ref=e13]:
+          - link "課題" [ref=e14] [cursor=pointer]:
+            - /url: "#issues"
+          - link "サービス" [ref=e15] [cursor=pointer]:
+            - /url: "#services"
+          - link "ご利用の流れ" [ref=e16] [cursor=pointer]:
+            - /url: "#flow"
+          - link "料金" [ref=e17] [cursor=pointer]:
+            - /url: "#pricing"
+        - generic [ref=e18]:
+          - link "ログイン" [ref=e19] [cursor=pointer]:
+            - /url: /login
+          - link "資料請求・お問い合わせ" [ref=e20] [cursor=pointer]:
+            - /url: /register
+            - text: 資料請求・お問い合わせ
+            - img [ref=e21]
+    - generic [ref=e24]:
+      - generic [ref=e25]:
+        - paragraph [ref=e26]: 定期配送マッチングプラットフォーム
+        - heading "2024年問題 にも対応 トラック手配の課題なら すべてお任せください" [level=1] [ref=e27]:
+          - generic [ref=e28]: 2024年問題
+          - text: にも対応
+          - text: トラック手配の課題なら
+          - text: すべてお任せください
+        - paragraph [ref=e29]: 定期配送の案件登録からドライバー選定、配送管理、請求まで。 物流の課題をワンストップで解決します。
+        - generic [ref=e30]:
+          - link "無料で始める" [ref=e31] [cursor=pointer]:
+            - /url: /register
+            - text: 無料で始める
+            - img [ref=e32]
+          - link "サービス詳細を見る" [ref=e34] [cursor=pointer]:
+            - /url: "#services"
+      - generic [ref=e37]:
+        - generic [ref=e40]: 配送ダッシュボード
+        - generic [ref=e41]:
+          - generic [ref=e42]:
+            - paragraph [ref=e43]: "24"
+            - paragraph [ref=e44]: 稼働中案件
+          - generic [ref=e45]:
+            - paragraph [ref=e46]: "156"
+            - paragraph [ref=e47]: 登録ドライバー
+          - generic [ref=e48]:
+            - paragraph [ref=e49]: 98%
+            - paragraph [ref=e50]: マッチング率
+        - generic [ref=e51]:
+          - generic [ref=e52]:
+            - generic [ref=e55]: 東京→大阪 定期便
+            - generic [ref=e56]: 配送中
+          - generic [ref=e57]:
+            - generic [ref=e60]: 埼玉→名古屋 週3便
+            - generic [ref=e61]: 配送中
+          - generic [ref=e62]:
+            - generic [ref=e65]: 千葉→仙台 月次
+            - generic [ref=e66]: 配送中
+    - generic [ref=e68]:
+      - paragraph [ref=e69]: 導入実績
+      - generic [ref=e70]:
+        - generic [ref=e71]:
+          - generic [ref=e72]: 500+
+          - generic [ref=e73]: 登録ドライバー
+        - generic [ref=e74]:
+          - generic [ref=e75]: 1,200+
+          - generic [ref=e76]: 配送実績
+        - generic [ref=e77]:
+          - generic [ref=e78]: 98%
+          - generic [ref=e79]: マッチング成功率
+        - generic [ref=e80]:
+          - generic [ref=e81]: 50+
+          - generic [ref=e82]: 導入企業
+    - generic [ref=e84]:
+      - generic [ref=e85]:
+        - paragraph [ref=e86]: ISSUES
+        - heading "こんな課題、ありませんか？" [level=2] [ref=e87]
+      - generic [ref=e88]:
+        - generic [ref=e89]:
+          - generic [ref=e90]: ドライバー不足
+          - img [ref=e92]
+          - heading "定期配送のドライバーが見つからない" [level=3] [ref=e94]
+          - paragraph [ref=e95]: 2024年問題でドライバーの確保がますます困難に。既存の手配方法では安定した配送体制を維持できない。
+        - generic [ref=e96]:
+          - generic [ref=e97]: 業務の非効率
+          - img [ref=e99]
+          - heading "手配・管理に時間がかかりすぎる" [level=3] [ref=e102]
+          - paragraph [ref=e103]: 電話・FAX・メールでのやりとりが多く、配車手配や進捗管理に膨大な工数がかかっている。
+        - generic [ref=e104]:
+          - generic [ref=e105]: コスト最適化
+          - img [ref=e107]
+          - heading "配送コストが適正かわからない" [level=3] [ref=e109]
+          - paragraph [ref=e110]: 相見積もりが取りにくく、配送料の妥当性が判断できない。コスト削減の余地があるのか不透明。
+      - generic [ref=e112]:
+        - img [ref=e113]
+        - generic [ref=e116]: これらの課題をワンストップで解決します
+    - generic [ref=e118]:
+      - generic [ref=e119]:
+        - paragraph [ref=e120]: SERVICES
+        - heading "定期配送に特化した4つの機能" [level=2] [ref=e121]
+        - paragraph [ref=e122]: 荷主とドライバー双方の業務効率化を支援する、物流プラットフォームです
+      - generic [ref=e123]:
+        - generic [ref=e124]:
+          - img [ref=e126]
+          - generic [ref=e129]:
+            - heading "スマートマッチング" [level=3] [ref=e130]
+            - paragraph [ref=e131]: 配送エリア・車両タイプ・スケジュールなどの複合条件で、最適なドライバーを自動提案。手配工数を大幅に削減します。
+            - generic [ref=e132]:
+              - text: 詳しく見る
+              - img [ref=e133]
+        - generic [ref=e135]:
+          - img [ref=e137]
+          - generic [ref=e139]:
+            - heading "一元管理メッセージ" [level=3] [ref=e140]
+            - paragraph [ref=e141]: 案件ごとにドライバーとのやりとりを集約。電話・FAXの代わりに、条件交渉から日程調整までアプリ内で完結。
+            - generic [ref=e142]:
+              - text: 詳しく見る
+              - img [ref=e143]
+        - generic [ref=e145]:
+          - img [ref=e147]
+          - generic [ref=e151]:
+            - heading "配送スケジュール管理" [level=3] [ref=e152]
+            - paragraph [ref=e153]: 定期配送のスケジュールをカレンダーで一元管理。配送状況をリアルタイムで把握し、トラブルを未然に防ぎます。
+            - generic [ref=e154]:
+              - text: 詳しく見る
+              - img [ref=e155]
+        - generic [ref=e157]:
+          - img [ref=e159]
+          - generic [ref=e162]:
+            - heading "請求・支払い自動化" [level=3] [ref=e163]
+            - paragraph [ref=e164]: 配送完了ベースで自動集計。請求書発行から支払いステータスの確認まで、経理業務の工数を削減できます。
+            - generic [ref=e165]:
+              - text: 詳しく見る
+              - img [ref=e166]
+    - generic [ref=e169]:
+      - generic [ref=e170]:
+        - paragraph [ref=e171]: FOR DRIVERS
+        - heading "ドライバーパートナー募集中" [level=2] [ref=e172]
+        - paragraph [ref=e173]: 登録無料・案件検索から応募までかんたん。安定した定期配送案件が見つかります。
+      - link "ドライバー登録" [ref=e174] [cursor=pointer]:
+        - /url: /driver
+        - text: ドライバー登録
+        - img [ref=e175]
+    - generic [ref=e178]:
+      - generic [ref=e179]:
+        - paragraph [ref=e180]: FLOW
+        - heading "ご利用の流れ" [level=2] [ref=e181]
+        - paragraph [ref=e182]: 登録から配送開始まで、最短即日で始められます
+      - generic [ref=e183]:
+        - heading "荷主の方" [level=3] [ref=e184]: 荷主の方
+        - generic [ref=e186]:
+          - generic [ref=e187]:
+            - generic [ref=e188]:
+              - generic [ref=e189]: "01"
+              - img [ref=e191]
+            - heading "案件を登録" [level=4] [ref=e195]
+            - paragraph [ref=e196]: 配送エリア・頻度・車両タイプなどを入力して案件を公開
+          - generic [ref=e197]:
+            - generic [ref=e198]:
+              - generic [ref=e199]: "02"
+              - img [ref=e201]
+            - heading "ドライバーを選定" [level=4] [ref=e206]
+            - paragraph [ref=e207]: 応募ドライバーのプロフィール・評価を確認し承認
+          - generic [ref=e208]:
+            - generic [ref=e209]:
+              - generic [ref=e210]: "03"
+              - img [ref=e212]
+            - heading "配送開始・管理" [level=4] [ref=e217]
+            - paragraph [ref=e218]: 配送状況をリアルタイム確認。完了後に評価・精算
+      - generic [ref=e219]:
+        - heading "ドライバーの方" [level=3] [ref=e220]: ドライバーの方
+        - generic [ref=e222]:
+          - generic [ref=e223]:
+            - generic [ref=e224]:
+              - generic [ref=e225]: "01"
+              - img [ref=e227]
+            - heading "プロフィール登録" [level=4] [ref=e232]
+            - paragraph [ref=e233]: 対応エリア・車両情報・稼働スケジュールを登録
+          - generic [ref=e234]:
+            - generic [ref=e235]:
+              - generic [ref=e236]: "02"
+              - img [ref=e238]
+            - heading "案件に応募" [level=4] [ref=e242]
+            - paragraph [ref=e243]: 条件に合う案件を検索し、気になる案件に応募
+          - generic [ref=e244]:
+            - generic [ref=e245]:
+              - generic [ref=e246]: "03"
+              - img [ref=e248]
+            - heading "配送・報酬受取" [level=4] [ref=e250]
+            - paragraph [ref=e251]: 承認後すぐに配送開始。完了報告で報酬が確定
+    - generic [ref=e253]:
+      - generic [ref=e254]:
+        - paragraph [ref=e255]: PRICING
+        - heading "シンプルな料金体系" [level=2] [ref=e256]
+        - paragraph [ref=e257]: 初期費用・月額費用なし。配送成立時のみ手数料が発生します
+      - generic [ref=e258]:
+        - generic [ref=e259]:
+          - generic [ref=e260]: 荷主プラン
+          - generic [ref=e261]:
+            - generic [ref=e262]: 10%
+            - generic [ref=e263]: / 配送料
+          - paragraph [ref=e264]: 配送成立時のみ手数料が発生
+          - list [ref=e266]:
+            - listitem [ref=e267]:
+              - img [ref=e268]
+              - text: 案件掲載数 無制限
+            - listitem [ref=e271]:
+              - img [ref=e272]
+              - text: ドライバー検索・閲覧
+            - listitem [ref=e275]:
+              - img [ref=e276]
+              - text: アプリ内メッセージ
+            - listitem [ref=e279]:
+              - img [ref=e280]
+              - text: 配送管理ダッシュボード
+            - listitem [ref=e283]:
+              - img [ref=e284]
+              - text: 請求書自動発行
+          - link "荷主として登録" [ref=e287] [cursor=pointer]:
+            - /url: /register
+            - text: 荷主として登録
+            - img [ref=e288]
+        - generic [ref=e290]:
+          - generic [ref=e291]:
+            - generic [ref=e292]: ドライバープラン
+            - generic [ref=e293]: おすすめ
+          - generic [ref=e295]: 無料
+          - paragraph [ref=e296]: ドライバーの方は完全無料
+          - list [ref=e298]:
+            - listitem [ref=e299]:
+              - img [ref=e300]
+              - text: 案件検索・応募 無制限
+            - listitem [ref=e303]:
+              - img [ref=e304]
+              - text: プロフィール公開
+            - listitem [ref=e307]:
+              - img [ref=e308]
+              - text: アプリ内メッセージ
+            - listitem [ref=e311]:
+              - img [ref=e312]
+              - text: 配送スケジュール管理
+            - listitem [ref=e315]:
+              - img [ref=e316]
+              - text: 報酬・実績管理
+          - link "ドライバーとして登録" [ref=e319] [cursor=pointer]:
+            - /url: /driver
+            - text: ドライバーとして登録
+            - img [ref=e320]
+    - generic [ref=e324]:
+      - heading "定期配送の課題を今すぐ解決しませんか？" [level=2] [ref=e325]
+      - paragraph [ref=e326]: 登録は無料・最短1分。まずはお気軽にお問い合わせください。
+      - generic [ref=e327]:
+        - link "無料で始める" [ref=e328] [cursor=pointer]:
+          - /url: /register
+          - text: 無料で始める
+          - img [ref=e329]
+        - link "ドライバーの方はこちら" [ref=e331] [cursor=pointer]:
+          - /url: /driver
+    - contentinfo [ref=e332]:
+      - generic [ref=e333]:
+        - generic [ref=e334]:
+          - generic [ref=e335]:
+            - link "定期配送マッチング" [ref=e336] [cursor=pointer]:
+              - /url: /
+              - img [ref=e338]
+              - generic [ref=e343]: 定期配送マッチング
+            - paragraph [ref=e344]:
+              - text: 荷主とドライバーをつなぐ
+              - text: 定期配送マッチングプラットフォーム
+          - generic [ref=e345]:
+            - heading "サービス" [level=4] [ref=e346]
+            - list [ref=e347]:
+              - listitem [ref=e348]:
+                - link "スマートマッチング" [ref=e349] [cursor=pointer]:
+                  - /url: "#services"
+              - listitem [ref=e350]:
+                - link "配送管理" [ref=e351] [cursor=pointer]:
+                  - /url: "#services"
+              - listitem [ref=e352]:
+                - link "請求・支払い" [ref=e353] [cursor=pointer]:
+                  - /url: "#services"
+          - generic [ref=e354]:
+            - heading "ご利用案内" [level=4] [ref=e355]
+            - list [ref=e356]:
+              - listitem [ref=e357]:
+                - link "ログイン" [ref=e358] [cursor=pointer]:
+                  - /url: /login
+              - listitem [ref=e359]:
+                - link "荷主登録" [ref=e360] [cursor=pointer]:
+                  - /url: /register
+              - listitem [ref=e361]:
+                - link "ドライバー登録" [ref=e362] [cursor=pointer]:
+                  - /url: /driver
+          - generic [ref=e363]:
+            - heading "その他" [level=4] [ref=e364]
+            - list [ref=e365]:
+              - listitem [ref=e366]:
+                - link "利用規約" [ref=e367] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e368]:
+                - link "プライバシーポリシー" [ref=e369] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e370]:
+                - link "セキュリティ" [ref=e371] [cursor=pointer]:
+                  - /url: "#"
+        - generic [ref=e372]: © 2024 定期配送マッチング All rights reserved.
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e378] [cursor=pointer]:
+    - img [ref=e379]
+  - alert [ref=e382]

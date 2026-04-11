@@ -1,0 +1,165 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - img [ref=e6]
+        - generic [ref=e11]: 配送マッチング
+      - navigation [ref=e12]:
+        - link "ダッシュボード" [ref=e13] [cursor=pointer]:
+          - /url: /dashboard
+          - img [ref=e14]
+          - text: ダッシュボード
+        - link "案件管理" [ref=e19] [cursor=pointer]:
+          - /url: /jobs
+          - img [ref=e20]
+          - text: 案件管理
+        - link "ドライバー管理" [ref=e24] [cursor=pointer]:
+          - /url: /drivers
+          - img [ref=e25]
+          - text: ドライバー管理
+        - link "配送トラッキング" [ref=e30] [cursor=pointer]:
+          - /url: /tracking
+          - img [ref=e31]
+          - text: 配送トラッキング
+        - link "請求・支払い" [ref=e34] [cursor=pointer]:
+          - /url: /billing
+          - img [ref=e35]
+          - text: 請求・支払い
+        - link "メッセージ" [ref=e37] [cursor=pointer]:
+          - /url: /messages
+          - img [ref=e38]
+          - text: メッセージ
+        - link "設定" [ref=e40] [cursor=pointer]:
+          - /url: /settings
+          - img [ref=e41]
+          - text: 設定
+      - generic [ref=e45]:
+        - paragraph [ref=e46]: 荷主管理画面
+        - paragraph [ref=e47]: v1.0
+    - generic [ref=e48]:
+      - banner [ref=e49]:
+        - generic [ref=e50]:
+          - button "2" [ref=e51]:
+            - img
+            - generic [ref=e52]: "2"
+          - button "田中 田中 太郎" [ref=e53]:
+            - generic [ref=e55]: 田中
+            - generic [ref=e56]: 田中 太郎
+      - main [ref=e57]:
+        - generic [ref=e58]:
+          - generic [ref=e59]:
+            - heading "案件管理" [level=1] [ref=e60]
+            - link "新規案件作成" [ref=e61] [cursor=pointer]:
+              - /url: /jobs/new
+              - button "新規案件作成" [ref=e62]:
+                - img
+                - text: 新規案件作成
+          - generic [ref=e63]:
+            - link "すべて" [ref=e64] [cursor=pointer]:
+              - /url: /jobs
+              - generic [ref=e65]: すべて
+            - link "下書き" [ref=e66] [cursor=pointer]:
+              - /url: /jobs?status=draft
+              - generic [ref=e67]: 下書き
+            - link "募集中" [ref=e68] [cursor=pointer]:
+              - /url: /jobs?status=open
+              - generic [ref=e69]: 募集中
+            - link "マッチ済み" [ref=e70] [cursor=pointer]:
+              - /url: /jobs?status=matched
+              - generic [ref=e71]: マッチ済み
+            - link "終了" [ref=e72] [cursor=pointer]:
+              - /url: /jobs?status=closed
+              - generic [ref=e73]: 終了
+          - generic [ref=e74]:
+            - link "東京→横浜 冷蔵食品定期配送 募集中 東京都中央区築地5-2-1 → 神奈川県横浜市中区港町1-1 毎週月・水・金 06:00〜09:00 ¥18,000 / 回 4t車 冷蔵 6ヶ月契約 2" [ref=e75] [cursor=pointer]:
+              - /url: /jobs/job-001
+              - generic [ref=e78]:
+                - generic [ref=e79]:
+                  - generic [ref=e80]:
+                    - heading "東京→横浜 冷蔵食品定期配送" [level=3] [ref=e81]
+                    - generic [ref=e82]: 募集中
+                  - generic [ref=e83]:
+                    - generic [ref=e84]:
+                      - img [ref=e85]
+                      - generic [ref=e88]: 東京都中央区築地5-2-1 → 神奈川県横浜市中区港町1-1
+                    - generic [ref=e89]:
+                      - img [ref=e90]
+                      - generic [ref=e92]: 毎週月・水・金 06:00〜09:00
+                    - generic [ref=e93]:
+                      - img [ref=e94]
+                      - generic [ref=e97]: ¥18,000 / 回
+                  - generic [ref=e98]:
+                    - generic [ref=e99]: 4t車
+                    - generic [ref=e100]: 冷蔵
+                    - generic [ref=e101]: 6ヶ月契約
+                - generic [ref=e102]:
+                  - img [ref=e103]
+                  - generic [ref=e108]: "2"
+            - link "新宿→さいたま 精密機器配送 マッチ済み 東京都新宿区西新宿2-8-1 → 埼玉県さいたま市大宮区桜木町1-7-5 毎週火・木 10:00〜14:00 ¥22,000 / 回 2t車 精密 12ヶ月契約 1" [ref=e109] [cursor=pointer]:
+              - /url: /jobs/job-002
+              - generic [ref=e112]:
+                - generic [ref=e113]:
+                  - generic [ref=e114]:
+                    - heading "新宿→さいたま 精密機器配送" [level=3] [ref=e115]
+                    - generic [ref=e116]: マッチ済み
+                  - generic [ref=e117]:
+                    - generic [ref=e118]:
+                      - img [ref=e119]
+                      - generic [ref=e122]: 東京都新宿区西新宿2-8-1 → 埼玉県さいたま市大宮区桜木町1-7-5
+                    - generic [ref=e123]:
+                      - img [ref=e124]
+                      - generic [ref=e126]: 毎週火・木 10:00〜14:00
+                    - generic [ref=e127]:
+                      - img [ref=e128]
+                      - generic [ref=e131]: ¥22,000 / 回
+                  - generic [ref=e132]:
+                    - generic [ref=e133]: 2t車
+                    - generic [ref=e134]: 精密
+                    - generic [ref=e135]: 12ヶ月契約
+                - generic [ref=e136]:
+                  - img [ref=e137]
+                  - generic [ref=e142]: "1"
+            - link "品川→千葉 常温雑貨配送 下書き 東京都品川区東品川2-3-12 → 千葉県千葉市中央区中央1-11-1 毎週土 08:00〜12:00 ¥12,000 / 回 軽車 常温 3ヶ月契約" [ref=e143] [cursor=pointer]:
+              - /url: /jobs/job-003
+              - generic [ref=e147]:
+                - generic [ref=e148]:
+                  - heading "品川→千葉 常温雑貨配送" [level=3] [ref=e149]
+                  - generic [ref=e150]: 下書き
+                - generic [ref=e151]:
+                  - generic [ref=e152]:
+                    - img [ref=e153]
+                    - generic [ref=e156]: 東京都品川区東品川2-3-12 → 千葉県千葉市中央区中央1-11-1
+                  - generic [ref=e157]:
+                    - img [ref=e158]
+                    - generic [ref=e160]: 毎週土 08:00〜12:00
+                  - generic [ref=e161]:
+                    - img [ref=e162]
+                    - generic [ref=e165]: ¥12,000 / 回
+                - generic [ref=e166]:
+                  - generic [ref=e167]: 軽車
+                  - generic [ref=e168]: 常温
+                  - generic [ref=e169]: 3ヶ月契約
+            - link "渋谷→川崎 冷凍食品配送 終了 東京都渋谷区渋谷2-24-12 → 神奈川県川崎市川崎区駅前本町11-2 毎週月・木 05:00〜08:00 ¥15,000 / 回 2t車 冷凍 6ヶ月契約" [ref=e170] [cursor=pointer]:
+              - /url: /jobs/job-004
+              - generic [ref=e174]:
+                - generic [ref=e175]:
+                  - heading "渋谷→川崎 冷凍食品配送" [level=3] [ref=e176]
+                  - generic [ref=e177]: 終了
+                - generic [ref=e178]:
+                  - generic [ref=e179]:
+                    - img [ref=e180]
+                    - generic [ref=e183]: 東京都渋谷区渋谷2-24-12 → 神奈川県川崎市川崎区駅前本町11-2
+                  - generic [ref=e184]:
+                    - img [ref=e185]
+                    - generic [ref=e187]: 毎週月・木 05:00〜08:00
+                  - generic [ref=e188]:
+                    - img [ref=e189]
+                    - generic [ref=e192]: ¥15,000 / 回
+                - generic [ref=e193]:
+                  - generic [ref=e194]: 2t車
+                  - generic [ref=e195]: 冷凍
+                  - generic [ref=e196]: 6ヶ月契約
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e202] [cursor=pointer]:
+    - img [ref=e203]
+  - alert [ref=e206]

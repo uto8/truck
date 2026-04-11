@@ -1,0 +1,54 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - img [ref=e7]
+        - generic [ref=e10]: 配送マッチング
+      - heading "荷主とドライバーを つなぐプラットフォーム" [level=1] [ref=e11]:
+        - text: 荷主とドライバーを
+        - text: つなぐプラットフォーム
+      - paragraph [ref=e12]: 定期配送案件の登録からドライバーの選定、 スケジュール管理、決済までをワンストップで実現します。
+      - generic [ref=e13]:
+        - generic [ref=e14]:
+          - paragraph [ref=e15]: 500+
+          - paragraph [ref=e16]: 登録ドライバー
+        - generic [ref=e17]:
+          - paragraph [ref=e18]: 98%
+          - paragraph [ref=e19]: マッチング率
+        - generic [ref=e20]:
+          - paragraph [ref=e21]: "4.8"
+          - paragraph [ref=e22]: 平均評価
+    - generic [ref=e25]:
+      - generic [ref=e26]:
+        - img [ref=e28]
+        - generic [ref=e33]: 荷主アカウント登録
+        - generic [ref=e34]: 配送マッチングを始めましょう
+      - generic [ref=e36]:
+        - generic [ref=e37]:
+          - generic [ref=e38]: 氏名（担当者名）
+          - textbox "氏名（担当者名）" [ref=e39]
+        - generic [ref=e40]:
+          - generic [ref=e41]: 法人名（任意）
+          - textbox "法人名（任意）" [ref=e42]
+        - generic [ref=e43]:
+          - generic [ref=e44]: メールアドレス
+          - textbox "メールアドレス" [ref=e45]
+        - generic [ref=e46]:
+          - generic [ref=e47]: 電話番号
+          - textbox "電話番号" [ref=e48]:
+            - /placeholder: "09012345678"
+        - generic [ref=e49]:
+          - generic [ref=e50]: パスワード
+          - textbox "パスワード" [ref=e51]
+        - generic [ref=e52]:
+          - generic [ref=e53]: パスワード（確認）
+          - textbox "パスワード（確認）" [ref=e54]
+        - button "アカウント登録" [ref=e55]
+        - paragraph [ref=e56]:
+          - text: すでにアカウントをお持ちの方は
+          - link "ログイン" [ref=e57] [cursor=pointer]:
+            - /url: /login
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e63] [cursor=pointer]:
+    - img [ref=e64]
+  - alert [ref=e67]

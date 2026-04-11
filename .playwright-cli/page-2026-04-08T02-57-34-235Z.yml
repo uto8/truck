@@ -1,0 +1,32 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - heading "メッセージ" [level=1] [ref=e5]
+      - link "高橋 高橋製作所 大田区→相模原 精密部品配送" [ref=e9] [cursor=pointer]:
+        - /url: /messages/match-d01
+        - generic [ref=e11]: 高橋
+        - generic [ref=e12]:
+          - paragraph [ref=e14]: 高橋製作所
+          - paragraph [ref=e15]: 大田区→相模原 精密部品配送
+    - navigation [ref=e16]:
+      - generic [ref=e17]:
+        - link "探す" [ref=e18] [cursor=pointer]:
+          - /url: /driver
+          - img [ref=e20]
+          - generic [ref=e23]: 探す
+        - link "マイ案件" [ref=e24] [cursor=pointer]:
+          - /url: /driver/my-jobs
+          - img [ref=e26]
+          - generic [ref=e29]: マイ案件
+        - link "メッセージ" [ref=e30] [cursor=pointer]:
+          - /url: /driver/messages
+          - img [ref=e32]
+          - generic [ref=e34]: メッセージ
+        - link "マイページ" [ref=e35] [cursor=pointer]:
+          - /url: /driver/profile
+          - img [ref=e37]
+          - generic [ref=e40]: マイページ
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e46] [cursor=pointer]:
+    - img [ref=e47]
+  - alert [ref=e50]

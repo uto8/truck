@@ -1,0 +1,256 @@
+[     371ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[     405ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  133451ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  134282ms] [LOG] [Fast Refresh] done in 949ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  213956ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  214630ms] [LOG] [Fast Refresh] done in 794ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  217442ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  217453ms] [LOG] [Fast Refresh] done in 113ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  990684ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  991121ms] [LOG] [Fast Refresh] done in 543ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[ 8253446ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=expVjAYq7ZBNNZTCs2ibW' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:13299
+[ 8254463ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=expVjAYq7ZBNNZTCs2ibW' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:13299
+[ 8255478ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=expVjAYq7ZBNNZTCs2ibW' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:13299
+[ 8256506ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=expVjAYq7ZBNNZTCs2ibW' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:13299
+[ 8257516ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=expVjAYq7ZBNNZTCs2ibW' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:13299
+[ 8262533ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=expVjAYq7ZBNNZTCs2ibW' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:13299
+[ 8267554ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=expVjAYq7ZBNNZTCs2ibW' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:13299
+[ 8272591ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=expVjAYq7ZBNNZTCs2ibW' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:13299
+[ 8277615ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=expVjAYq7ZBNNZTCs2ibW' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:13299
+[ 8282691ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=expVjAYq7ZBNNZTCs2ibW' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:13299
+[ 8287834ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=expVjAYq7ZBNNZTCs2ibW' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:13299
+[ 8292938ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=expVjAYq7ZBNNZTCs2ibW' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:13299
+[11535683ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:3000/static/js/bundle.js:125508
+[11535857ms] [ERROR] Warning: validateDOMNesting(...): %s cannot appear as a descendant of <%s>.%s <div> p 
+    at div
+    at div
+    at div
+    at div
+    at div
+    at header
+    at Header (http://localhost:3000/static/js/bundle.js:4520:3)
+    at DefaultPropsProvider (http://localhost:3000/static/js/bundle.js:67637:3)
+    at RtlProvider (http://localhost:3000/static/js/bundle.js:67807:7)
+    at ThemeProvider (http://localhost:3000/static/js/bundle.js:66307:5)
+    at ThemeProvider (http://localhost:3000/static/js/bundle.js:67896:5)
+    at ThemeProvider (http://localhost:3000/static/js/bundle.js:64618:14)
+    at p
+    at http://localhost:3000/static/js/bundle.js:34733:66
+    at Typography (http://localhost:3000/static/js/bundle.js:63378:92)
+    at Error404
+    at RenderedRoute (http://localhost:3000/static/js/bundle.js:128499:5)
+    at Routes (http://localhost:3000/static/js/bundle.js:129233:5)
+    at MaintenanceProvider (http://localhost:3000/static/js/bundle.js:5457:3)
+    at Router (http://localhost:3000/static/js/bundle.js:129167:15)
+    at BrowserRouter (http://localhost:3000/static/js/bundle.js:127068:5)
+    at BasicAuthWrapper (http://localhost:3000/static/js/bundle.js:127:3)
+    at App (http://localhost:3000/static/js/bundle.js:224:83) @ http://localhost:3000/static/js/bundle.js:99821
+[11535857ms] [ERROR] Warning: validateDOMNesting(...): %s cannot appear as a descendant of <%s>.%s <header> p 
+    at header
+    at Header (http://localhost:3000/static/js/bundle.js:4520:3)
+    at DefaultPropsProvider (http://localhost:3000/static/js/bundle.js:67637:3)
+    at RtlProvider (http://localhost:3000/static/js/bundle.js:67807:7)
+    at ThemeProvider (http://localhost:3000/static/js/bundle.js:66307:5)
+    at ThemeProvider (http://localhost:3000/static/js/bundle.js:67896:5)
+    at ThemeProvider (http://localhost:3000/static/js/bundle.js:64618:14)
+    at p
+    at http://localhost:3000/static/js/bundle.js:34733:66
+    at Typography (http://localhost:3000/static/js/bundle.js:63378:92)
+    at Error404
+    at RenderedRoute (http://localhost:3000/static/js/bundle.js:128499:5)
+    at Routes (http://localhost:3000/static/js/bundle.js:129233:5)
+    at MaintenanceProvider (http://localhost:3000/static/js/bundle.js:5457:3)
+    at Router (http://localhost:3000/static/js/bundle.js:129167:15)
+    at BrowserRouter (http://localhost:3000/static/js/bundle.js:127068:5)
+    at BasicAuthWrapper (http://localhost:3000/static/js/bundle.js:127:3)
+    at App (http://localhost:3000/static/js/bundle.js:224:83) @ http://localhost:3000/static/js/bundle.js:99821
+[11535858ms] [ERROR] Warning: validateDOMNesting(...): %s cannot appear as a descendant of <%s>.%s <h1> p 
+    at h1
+    at http://localhost:3000/static/js/bundle.js:34733:66
+    at Typography (http://localhost:3000/static/js/bundle.js:63378:92)
+    at DefaultPropsProvider (http://localhost:3000/static/js/bundle.js:67637:3)
+    at RtlProvider (http://localhost:3000/static/js/bundle.js:67807:7)
+    at ThemeProvider (http://localhost:3000/static/js/bundle.js:66307:5)
+    at ThemeProvider (http://localhost:3000/static/js/bundle.js:67896:5)
+    at ThemeProvider (http://localhost:3000/static/js/bundle.js:64618:14)
+    at p
+    at http://localhost:3000/static/js/bundle.js:34733:66
+    at Typography (http://localhost:3000/static/js/bundle.js:63378:92)
+    at Error404
+    at RenderedRoute (http://localhost:3000/static/js/bundle.js:128499:5)
+    at Routes (http://localhost:3000/static/js/bundle.js:129233:5)
+    at MaintenanceProvider (http://localhost:3000/static/js/bundle.js:5457:3)
+    at Router (http://localhost:3000/static/js/bundle.js:129167:15)
+    at BrowserRouter (http://localhost:3000/static/js/bundle.js:127068:5)
+    at BasicAuthWrapper (http://localhost:3000/static/js/bundle.js:127:3)
+    at App (http://localhost:3000/static/js/bundle.js:224:83) @ http://localhost:3000/static/js/bundle.js:99821
+[11536127ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://localhost:3000/static/js/bundle.js:128915
+[11536127ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://localhost:3000/static/js/bundle.js:128915
+[11536738ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://api.clemy.jp/news:0
+[11536739ms] [ERROR] ニュース一覧取得エラー: Error: HTTP error! status: 401
+    at getNewsList (http://localhost:3000/static/js/bundle.js:12737:15) @ http://localhost:3000/static/js/bundle.js:12754
+[11536825ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://api.clemy.jp/news:0
+[11536825ms] [ERROR] ニュース一覧取得エラー: Error: HTTP error! status: 401
+    at getNewsList (http://localhost:3000/static/js/bundle.js:12737:15) @ http://localhost:3000/static/js/bundle.js:12754
+[12385028ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:3000/static/js/bundle.js:125507
+[12385330ms] [ERROR] Warning: validateDOMNesting(...): %s cannot appear as a descendant of <%s>.%s <div> p 
+    at div
+    at div
+    at div
+    at div
+    at div
+    at header
+    at Header (http://localhost:3000/static/js/bundle.js:4520:3)
+    at DefaultPropsProvider (http://localhost:3000/static/js/bundle.js:67636:3)
+    at RtlProvider (http://localhost:3000/static/js/bundle.js:67806:7)
+    at ThemeProvider (http://localhost:3000/static/js/bundle.js:66306:5)
+    at ThemeProvider (http://localhost:3000/static/js/bundle.js:67895:5)
+    at ThemeProvider (http://localhost:3000/static/js/bundle.js:64617:14)
+    at p
+    at http://localhost:3000/static/js/bundle.js:34732:66
+    at Typography (http://localhost:3000/static/js/bundle.js:63377:92)
+    at Error404
+    at RenderedRoute (http://localhost:3000/static/js/bundle.js:128498:5)
+    at Routes (http://localhost:3000/static/js/bundle.js:129232:5)
+    at MaintenanceProvider (http://localhost:3000/static/js/bundle.js:5457:3)
+    at Router (http://localhost:3000/static/js/bundle.js:129166:15)
+    at BrowserRouter (http://localhost:3000/static/js/bundle.js:127067:5)
+    at BasicAuthWrapper (http://localhost:3000/static/js/bundle.js:127:3)
+    at App (http://localhost:3000/static/js/bundle.js:224:83) @ http://localhost:3000/static/js/bundle.js:99820
+[12385330ms] [ERROR] Warning: validateDOMNesting(...): %s cannot appear as a descendant of <%s>.%s <header> p 
+    at header
+    at Header (http://localhost:3000/static/js/bundle.js:4520:3)
+    at DefaultPropsProvider (http://localhost:3000/static/js/bundle.js:67636:3)
+    at RtlProvider (http://localhost:3000/static/js/bundle.js:67806:7)
+    at ThemeProvider (http://localhost:3000/static/js/bundle.js:66306:5)
+    at ThemeProvider (http://localhost:3000/static/js/bundle.js:67895:5)
+    at ThemeProvider (http://localhost:3000/static/js/bundle.js:64617:14)
+    at p
+    at http://localhost:3000/static/js/bundle.js:34732:66
+    at Typography (http://localhost:3000/static/js/bundle.js:63377:92)
+    at Error404
+    at RenderedRoute (http://localhost:3000/static/js/bundle.js:128498:5)
+    at Routes (http://localhost:3000/static/js/bundle.js:129232:5)
+    at MaintenanceProvider (http://localhost:3000/static/js/bundle.js:5457:3)
+    at Router (http://localhost:3000/static/js/bundle.js:129166:15)
+    at BrowserRouter (http://localhost:3000/static/js/bundle.js:127067:5)
+    at BasicAuthWrapper (http://localhost:3000/static/js/bundle.js:127:3)
+    at App (http://localhost:3000/static/js/bundle.js:224:83) @ http://localhost:3000/static/js/bundle.js:99820
+[12385332ms] [ERROR] Warning: validateDOMNesting(...): %s cannot appear as a descendant of <%s>.%s <h1> p 
+    at h1
+    at http://localhost:3000/static/js/bundle.js:34732:66
+    at Typography (http://localhost:3000/static/js/bundle.js:63377:92)
+    at DefaultPropsProvider (http://localhost:3000/static/js/bundle.js:67636:3)
+    at RtlProvider (http://localhost:3000/static/js/bundle.js:67806:7)
+    at ThemeProvider (http://localhost:3000/static/js/bundle.js:66306:5)
+    at ThemeProvider (http://localhost:3000/static/js/bundle.js:67895:5)
+    at ThemeProvider (http://localhost:3000/static/js/bundle.js:64617:14)
+    at p
+    at http://localhost:3000/static/js/bundle.js:34732:66
+    at Typography (http://localhost:3000/static/js/bundle.js:63377:92)
+    at Error404
+    at RenderedRoute (http://localhost:3000/static/js/bundle.js:128498:5)
+    at Routes (http://localhost:3000/static/js/bundle.js:129232:5)
+    at MaintenanceProvider (http://localhost:3000/static/js/bundle.js:5457:3)
+    at Router (http://localhost:3000/static/js/bundle.js:129166:15)
+    at BrowserRouter (http://localhost:3000/static/js/bundle.js:127067:5)
+    at BasicAuthWrapper (http://localhost:3000/static/js/bundle.js:127:3)
+    at App (http://localhost:3000/static/js/bundle.js:224:83) @ http://localhost:3000/static/js/bundle.js:99820
+[12385355ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://localhost:3000/static/js/bundle.js:128914
+[12385356ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://localhost:3000/static/js/bundle.js:128914
+[12385505ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8080/news:0
+[12385505ms] [ERROR] ニュース一覧取得エラー: TypeError: Failed to fetch
+    at getNewsList (http://localhost:3000/static/js/bundle.js:12732:30)
+    at http://localhost:3000/static/js/bundle.js:12767:7
+    at commitHookEffectListMount (http://localhost:3000/static/js/bundle.js:119802:30)
+    at commitPassiveMountOnFiber (http://localhost:3000/static/js/bundle.js:121295:17)
+    at commitPassiveMountEffects_complete (http://localhost:3000/static/js/bundle.js:121267:13)
+    at commitPassiveMountEffects_begin (http://localhost:3000/static/js/bundle.js:121257:11)
+    at commitPassiveMountEffects (http://localhost:3000/static/js/bundle.js:121247:7)
+    at flushPassiveEffectsImpl (http://localhost:3000/static/js/bundle.js:123130:7)
+    at flushPassiveEffects (http://localhost:3000/static/js/bundle.js:123083:18)
+    at http://localhost:3000/static/js/bundle.js:122898:13 @ http://localhost:3000/static/js/bundle.js:12754
+[12385510ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8080/news:0
+[12385510ms] [ERROR] ニュース一覧取得エラー: TypeError: Failed to fetch
+    at getNewsList (http://localhost:3000/static/js/bundle.js:12732:30)
+    at http://localhost:3000/static/js/bundle.js:12767:7
+    at commitHookEffectListMount (http://localhost:3000/static/js/bundle.js:119802:30)
+    at invokePassiveEffectMountInDEV (http://localhost:3000/static/js/bundle.js:121491:17)
+    at invokeEffectsInDev (http://localhost:3000/static/js/bundle.js:123388:15)
+    at commitDoubleInvokeEffectsInDEV (http://localhost:3000/static/js/bundle.js:123371:11)
+    at flushPassiveEffectsImpl (http://localhost:3000/static/js/bundle.js:123144:9)
+    at flushPassiveEffects (http://localhost:3000/static/js/bundle.js:123083:18)
+    at http://localhost:3000/static/js/bundle.js:122898:13
+    at workLoop (http://localhost:3000/static/js/bundle.js:157929:38) @ http://localhost:3000/static/js/bundle.js:12754
+[12868414ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:3000/static/js/bundle.js:125508
+[12869283ms] [ERROR] Warning: validateDOMNesting(...): %s cannot appear as a descendant of <%s>.%s <div> p 
+    at div
+    at div
+    at div
+    at div
+    at div
+    at header
+    at Header (http://localhost:3000/static/js/bundle.js:4520:3)
+    at DefaultPropsProvider (http://localhost:3000/static/js/bundle.js:67637:3)
+    at RtlProvider (http://localhost:3000/static/js/bundle.js:67807:7)
+    at ThemeProvider (http://localhost:3000/static/js/bundle.js:66307:5)
+    at ThemeProvider (http://localhost:3000/static/js/bundle.js:67896:5)
+    at ThemeProvider (http://localhost:3000/static/js/bundle.js:64618:14)
+    at p
+    at http://localhost:3000/static/js/bundle.js:34733:66
+    at Typography (http://localhost:3000/static/js/bundle.js:63378:92)
+    at Error404
+    at RenderedRoute (http://localhost:3000/static/js/bundle.js:128499:5)
+    at Routes (http://localhost:3000/static/js/bundle.js:129233:5)
+    at MaintenanceProvider (http://localhost:3000/static/js/bundle.js:5457:3)
+    at Router (http://localhost:3000/static/js/bundle.js:129167:15)
+    at BrowserRouter (http://localhost:3000/static/js/bundle.js:127068:5)
+    at BasicAuthWrapper (http://localhost:3000/static/js/bundle.js:127:3)
+    at App (http://localhost:3000/static/js/bundle.js:224:83) @ http://localhost:3000/static/js/bundle.js:99821
+[12869284ms] [ERROR] Warning: validateDOMNesting(...): %s cannot appear as a descendant of <%s>.%s <header> p 
+    at header
+    at Header (http://localhost:3000/static/js/bundle.js:4520:3)
+    at DefaultPropsProvider (http://localhost:3000/static/js/bundle.js:67637:3)
+    at RtlProvider (http://localhost:3000/static/js/bundle.js:67807:7)
+    at ThemeProvider (http://localhost:3000/static/js/bundle.js:66307:5)
+    at ThemeProvider (http://localhost:3000/static/js/bundle.js:67896:5)
+    at ThemeProvider (http://localhost:3000/static/js/bundle.js:64618:14)
+    at p
+    at http://localhost:3000/static/js/bundle.js:34733:66
+    at Typography (http://localhost:3000/static/js/bundle.js:63378:92)
+    at Error404
+    at RenderedRoute (http://localhost:3000/static/js/bundle.js:128499:5)
+    at Routes (http://localhost:3000/static/js/bundle.js:129233:5)
+    at MaintenanceProvider (http://localhost:3000/static/js/bundle.js:5457:3)
+    at Router (http://localhost:3000/static/js/bundle.js:129167:15)
+    at BrowserRouter (http://localhost:3000/static/js/bundle.js:127068:5)
+    at BasicAuthWrapper (http://localhost:3000/static/js/bundle.js:127:3)
+    at App (http://localhost:3000/static/js/bundle.js:224:83) @ http://localhost:3000/static/js/bundle.js:99821
+[12869287ms] [ERROR] Warning: validateDOMNesting(...): %s cannot appear as a descendant of <%s>.%s <h1> p 
+    at h1
+    at http://localhost:3000/static/js/bundle.js:34733:66
+    at Typography (http://localhost:3000/static/js/bundle.js:63378:92)
+    at DefaultPropsProvider (http://localhost:3000/static/js/bundle.js:67637:3)
+    at RtlProvider (http://localhost:3000/static/js/bundle.js:67807:7)
+    at ThemeProvider (http://localhost:3000/static/js/bundle.js:66307:5)
+    at ThemeProvider (http://localhost:3000/static/js/bundle.js:67896:5)
+    at ThemeProvider (http://localhost:3000/static/js/bundle.js:64618:14)
+    at p
+    at http://localhost:3000/static/js/bundle.js:34733:66
+    at Typography (http://localhost:3000/static/js/bundle.js:63378:92)
+    at Error404
+    at RenderedRoute (http://localhost:3000/static/js/bundle.js:128499:5)
+    at Routes (http://localhost:3000/static/js/bundle.js:129233:5)
+    at MaintenanceProvider (http://localhost:3000/static/js/bundle.js:5457:3)
+    at Router (http://localhost:3000/static/js/bundle.js:129167:15)
+    at BrowserRouter (http://localhost:3000/static/js/bundle.js:127068:5)
+    at BasicAuthWrapper (http://localhost:3000/static/js/bundle.js:127:3)
+    at App (http://localhost:3000/static/js/bundle.js:224:83) @ http://localhost:3000/static/js/bundle.js:99821
+[12869667ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://localhost:3000/static/js/bundle.js:128915
+[12869667ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://localhost:3000/static/js/bundle.js:128915
+[12870145ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://api.clemy.jp/news:0
+[12870145ms] [ERROR] ニュース一覧取得エラー: Error: HTTP error! status: 401
+    at getNewsList (http://localhost:3000/static/js/bundle.js:12737:15) @ http://localhost:3000/static/js/bundle.js:12754
+[12870297ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://api.clemy.jp/news:0
+[12870297ms] [ERROR] ニュース一覧取得エラー: Error: HTTP error! status: 401
+    at getNewsList (http://localhost:3000/static/js/bundle.js:12737:15) @ http://localhost:3000/static/js/bundle.js:12754

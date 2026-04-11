@@ -1,0 +1,51 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - heading "マイ案件" [level=1] [ref=e5]
+      - generic [ref=e7]:
+        - tablist [ref=e8]:
+          - tab "稼働中・承認済み (1)" [selected] [ref=e9]
+          - tab "応募中 (1)" [ref=e10]
+        - tabpanel "稼働中・承認済み (1)" [ref=e11]:
+          - generic [ref=e13]:
+            - generic [ref=e14]:
+              - heading "大田区→相模原 精密部品配送" [level=3] [ref=e15]
+              - generic [ref=e16]: 承認済み
+            - generic [ref=e17]:
+              - img [ref=e18]
+              - generic [ref=e22]: 高橋製作所
+            - generic [ref=e23]:
+              - generic [ref=e24]:
+                - img [ref=e25]
+                - generic [ref=e28]: 東京都大田区蒲田5-13-14 → 神奈川県相模原市中央区中央2-11-15
+              - generic [ref=e29]:
+                - img [ref=e30]
+                - generic [ref=e32]: 毎週月・水・金 07:00〜11:00
+              - generic [ref=e33]:
+                - img [ref=e34]
+                - generic [ref=e37]: ¥20,000 / 回
+            - generic [ref=e38]:
+              - img [ref=e39]
+              - text: 2026/4/6 に応募 → 2026/4/7 に承認
+    - navigation [ref=e42]:
+      - generic [ref=e43]:
+        - link "探す" [ref=e44] [cursor=pointer]:
+          - /url: /driver
+          - img [ref=e46]
+          - generic [ref=e49]: 探す
+        - link "マイ案件" [ref=e50] [cursor=pointer]:
+          - /url: /driver/my-jobs
+          - img [ref=e52]
+          - generic [ref=e55]: マイ案件
+        - link "メッセージ" [ref=e56] [cursor=pointer]:
+          - /url: /driver/messages
+          - img [ref=e58]
+          - generic [ref=e60]: メッセージ
+        - link "マイページ" [ref=e61] [cursor=pointer]:
+          - /url: /driver/profile
+          - img [ref=e63]
+          - generic [ref=e66]: マイページ
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e72] [cursor=pointer]:
+    - img [ref=e73]
+  - alert [ref=e76]
